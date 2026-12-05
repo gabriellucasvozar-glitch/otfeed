@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:44+00:00",
+ "generated_at": "2026-12-05T21:35+00:00",
  "categories": {
   "ports": "Ports & Terminals",
   "shipping": "Shipping & Freight",
@@ -13,6 +13,90 @@
   "company": "Company Watch"
  },
  "items": [
+  {
+   "id": "cf4ce965f388",
+   "title": "Hormuz Disruption To Delay Qatar’s North Field Expansion",
+   "original_title": "Hormuz Disruption To Delay Qatar’s North Field Expansion",
+   "url": "https://gcaptain.com/hormuz-disruption-to-delay-qatars-north-field-expansion/",
+   "source": "gCaptain",
+   "published": "2026-12-05T20:44+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "shipping",
+    "supplychain"
+   ],
+   "priority": "low",
+   "score": 7,
+   "regions": [
+    "Middle East"
+   ],
+   "tags": [
+    "disruption",
+    "hormuz",
+    "shipping"
+   ],
+   "summary": "LNG Tanker at the North Field, which lies north-east off the Qatar peninsula, is the biggest natural gasfield in the world. Image Via Qatargas Dec 5 (Reuters) – The construction of a part of QatarEnergy’s North Field gas expansion project will be delayed because shipping disruptions in the Strait of Hormuz , Energy Minister Saad al-Kaabi said on Saturday. Work on the south and west portions of the project is being delayed because the state-owned energy company cannot ship essential equipment through the strait into Qatar. Construction on the North Field East expansion has continued, with production expected to begin in the first half of 2027, Kaabi said. The expansion, which has east, south and west phases, would raise Qatar’s liquefied natural gas (LNG) production capacity from 77 million tons per year to 142 million tons once fully developed. Iranian missiles struck QatarEnergy’s Ras Laffan gas processing plants in March, damaging two LNG production trains and a gas-to-liquids facility and knocking out about 17% of Qatar’s LNG export capacity. Kaabi said Qatar’s gas-to-liquids plant would resume operations in a few weeks, while repairs to the two damaged LNG trains would take three years, with full production restored by mid-to-late 2029, Kaabi said.",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
+   "summary_method": "extract"
+  },
+  {
+   "id": "0519847532b2",
+   "title": "Farasan port pier hit and Riyadh-bound ballistic launch downed in Dec. 5 Red Sea attacks",
+   "original_title": "Farasan port pier hit and Riyadh-bound ballistic launch downed in Dec. 5 Red Sea attacks",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1lFMF9tVzNQUWtCaHcwYmxadzNyWUxkeHZUb3JobVNkMGJIZEhHYmVVTVVyQzV3YXhqcXZqRDI2eHE4QWphNXRZa3lOVlhNTndHUFJScHFyTzZoaEZCVWl2NkVTNzBjX0JyNko0X2RPRHZGZFFaeU9aQ21wU25TU29xYTJpczFRQm9XcWRlT2h2WGpCUHktU0RuV1NTZGI4b3ZVNDdxRTVHd3lQ?oc=5",
+   "source": "MLQ.ai",
+   "published": "2026-12-05T14:22+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "ports"
+   ],
+   "priority": "medium",
+   "score": 8,
+   "regions": [
+    "Middle East"
+   ],
+   "tags": [
+    "attack",
+    "port",
+    "red sea"
+   ],
+   "summary": "Farasan port pier hit and Riyadh-bound ballistic launch downed in Dec. 5 Red Sea attacks MLQ.ai",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "3cbfde7d87ed",
+   "title": "Rising Shipping Costs Threaten Farm Exports and Fertilizer Markets",
+   "original_title": "Rising Shipping Costs Threaten Farm Exports and Fertilizer Markets",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUldGQWJmdC05Z2NoTkp6QU9ibzlXZXo0WnNweTVBYnlOd2JSdjRqbWFfbXVsRVBFXzROZXh3alVIV0M5ODVUU2ZGNmNnWGpGZ2F0dGNIUzJFSHpvM1AwMnFJOE9XSnp1TzVLUC1UVXNhbHRoVFFPWmc2UlFLVHhfd3pRYWo2MXZnQ1RuOW9BY2Z4NG05SFNxN0M4ZFBrZHVhUXdUUw?oc=5",
+   "source": "AgroLatam",
+   "published": "2026-12-05T13:53+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities",
+    "shipping"
+   ],
+   "priority": "low",
+   "score": 6,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "fertilizer",
+    "shipping"
+   ],
+   "summary": "Rising Shipping Costs Threaten Farm Exports and Fertilizer Markets AgroLatam",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "feed"
+  },
   {
    "id": "ff6626addc52",
    "title": "Poland: Gdańsk port growing faster than top EU rivals",
@@ -40,6 +124,66 @@
     "port"
    ],
    "summary": "Poland: Gdańsk port growing faster than top EU rivals TVP World",
+   "why": "Competitor or partner port development on the Baltic.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "5951482ae4f1",
+   "title": "Trump’s China trade war: Why tariffs really won’t bring back American manufacturing",
+   "original_title": "Trump’s China trade war: Why tariffs really won’t bring back American manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVklWSFdlZnl6T1JzSjJpZ29FRk11TmhYaVRKN1JwNV9ZZEhNWlIxM1pEWWhBMjhOb1ZmMDZfbTh0S2w0cnlod1NmOGp5cHVvTk1NcUM0cjFFTlZVODEwa3R6QkI2eHR2YkR0Tk5qYzVVS0J6a0doU2VIY3hhWFpnbkI2Tjg0RlN3S1VuWW9LTkc?oc=5",
+   "source": "Vox",
+   "published": "2026-12-05T12:00+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "supplychain",
+   "categories": [
+    "supplychain",
+    "regulation",
+    "geopolitics"
+   ],
+   "priority": "medium",
+   "score": 10,
+   "regions": [
+    "Asia",
+    "North America"
+   ],
+   "tags": [
+    "china",
+    "manufacturing",
+    "tariff",
+    "trade war",
+    "war"
+   ],
+   "summary": "Trump’s China trade war: Why tariffs really won’t bring back American manufacturing Vox",
+   "why": "Shift in trade routes, sourcing or logistics demand that can change cargo volumes through Polish ports and corridors.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "0dac7f972273",
+   "title": "Port Polska: 57 km nowych dróg i przygotowania pod terminal",
+   "original_title": "Port Polska: 57 km nowych dróg i przygotowania pod terminal",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMVZBYVFtMUhrMHpETlEzcnhRLXpkR2lJYXgxLVFXbUxINlgtR2E2SlpIdkExMHJ6T18xcDlZNlJ4VDl0X3FOSGxSSGlacGdRUW1YR3o0QWpIR3FGOWdIVjd2SG5NSkczcnF2U1NRcmtUVU80ZHptOFNSQWxsdDBaTW1Qcy1WUXNfWmJhc1k2M3B3elpWdEdBRXRMLWFIbHQzMVpfQjM0S3g3NC1KX1NKNVluaHlWb1k?oc=5",
+   "source": "AVIATION24.PL",
+   "published": "2026-12-05T11:57+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "pl",
+   "category": "ports",
+   "categories": [
+    "ports"
+   ],
+   "priority": "medium",
+   "score": 10,
+   "regions": [
+    "Poland"
+   ],
+   "tags": [
+    "polska",
+    "port",
+    "port polska",
+    "terminal"
+   ],
+   "summary": "Port Polska: 57 km nowych dróg i przygotowania pod terminal AVIATION24.PL",
    "why": "Competitor or partner port development on the Baltic.",
    "summary_method": "feed"
   },
@@ -74,6 +218,32 @@
    "summary_method": "feed"
   },
   {
+   "id": "0d0d0d46c420",
+   "title": "Coal India caps Talcher guarantee at ₹1,117 crore as urea project advances",
+   "original_title": "Coal India caps Talcher guarantee at ₹1,117 crore as urea project advances",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcUNNZnJra3FTQm93RDl5WWNkU2UycEgyTzk5QUdhNkJ2Ym93Zk41MnJIbVZRNzh3RXQzazJjQVQ2S29FTDJkS0RGTUVwcVJDT0pkSS1ybWZLUzJ0bE5NY2xaR2dDYW1lR19fLWt6REV5cS1FeWFVRnpoTFRiaTZSWC05X3pBODZuOWk2YzlISUJtZF95dF8yLVo5RDdPVU1BY1BPcXNOOGlmT2IwZ3NwT2N2bDhYY1pNM1pUY2d5WV9MenFBUDJYODlFaWxIbHhJNHFOVzVGOWtQbGFKWG5jdHQxejZkOFNSOFHSAe8BQVVfeXFMTnZDWVBQWTNTOGdzM1FlOXZfMXVfTXRxMWpXdDdlUEtZUkhCU0NYMzU5NU1vZWVGSk93emttS3BFc0lpYW91ZENGanRaT3E2R29TMmJrY19QaWw2RW5GY0Z3cFJWRkVPbi1lN1pmam1RbjBsajBTYmJ2R05Xd2NGWC1tN09UNEdYX1BFYUoyZUhmcV92ZGJseVdoeEVDUlcwNWlGQkIzQXRlWlJ6LWJxM1NTd2RrLXMtcTZyR0tmZVJJNFZlaXEyRWlHWTdPa21aYS0yamcxZXhnTkZhMFo1bmJ5Znk5cWpGWXQyUlIzSnc?oc=5",
+   "source": "ET Chemicals",
+   "published": "2026-12-05T11:27+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities"
+   ],
+   "priority": "low",
+   "score": 7,
+   "regions": [
+    "Asia"
+   ],
+   "tags": [
+    "coal",
+    "urea"
+   ],
+   "summary": "Coal India caps Talcher guarantee at ₹1,117 crore as urea project advances ET Chemicals",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "feed"
+  },
+  {
    "id": "4dacb45dfea3",
    "title": "Adani wins approval for Karanja port takeover",
    "original_title": "Adani wins approval for Karanja port takeover",
@@ -98,6 +268,93 @@
    ],
    "summary": "Adani wins approval for Karanja port takeover Splash247",
    "why": "Consolidation move among ports, forwarders or rail operators that can shift competitive position.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "79bb99187fde",
+   "title": "An empty sea. How Ukraine halted Russian shipping in the Black Sea and the Sea of Azov",
+   "original_title": "An empty sea. How Ukraine halted Russian shipping in the Black Sea and the Sea of Azov",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FZUVjWmpDVFl4bXhRWDhrV3hvT2UtaWhhZnFhUTg2UEgzZGJFRFc1b2NVMERHVkF1U01RWUZlV2hweVNHdUhESmVGcVZsWEx4Ni1pdkwzMERULW12NTNJ?oc=5",
+   "source": "Texty.org.ua",
+   "published": "2026-12-05T10:17+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "shipping"
+   ],
+   "priority": "medium",
+   "score": 12,
+   "regions": [
+    "Ukraine & Black Sea",
+    "Russia & Belarus"
+   ],
+   "tags": [
+    "black sea",
+    "russia",
+    "russian",
+    "shipping",
+    "ukraine"
+   ],
+   "summary": "An empty sea. How Ukraine halted Russian shipping in the Black Sea and the Sea of Azov Texty.org.ua",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "7cf9a5672099",
+   "title": "Emirates Shipping Line and Wan Hai to launch India–Red Sea service",
+   "original_title": "Emirates Shipping Line and Wan Hai to launch India–Red Sea service",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTllGU2VQNFJUanUxQU5KUjRwNHJNWnRhR0Vhb2dFT3BxR09wZFFRODg4YmhyVFl3QVpJa3JmMlVCWXJTX1ZiclZsOVI2Y3FvWEFpZVpTRHpmR1ZXR2U5RWM2VVkyMUlTQm1TYkJ3ZFZEUHNadVlYNm0xdWc0N2NOQ09lVi0wWTJ2VnNBRFU4a0h0MVk0Q2dtYVN3?oc=5",
+   "source": "Container News",
+   "published": "2026-12-05T09:00+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "shipping"
+   ],
+   "priority": "low",
+   "score": 6,
+   "regions": [
+    "Middle East",
+    "Asia"
+   ],
+   "tags": [
+    "red sea",
+    "shipping"
+   ],
+   "summary": "Emirates Shipping Line and Wan Hai to launch India–Red Sea service Container News",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "840d33ec0e9c",
+   "title": "Lider na Bałtyku jest jeden. Terminal Baltic Hub z symbolicznym rekordem i apetytem na więcej",
+   "original_title": "Lider na Bałtyku jest jeden. Terminal Baltic Hub z symbolicznym rekordem i apetytem na więcej",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVkFfdWtWQ1ZaTFJvcTQ0V1BRVmh0Yzl4Smg2S2hvOEJSR1gwN0p2SGk4N1hmcXlaRENSUWdkZjJzQy14ZFdYdHJiNFRYM3ZhdUFrU2NmSmlCM3JZZmtCUFJNMy1NaFFlMFJ1R0oyU0xEUkRPUU1GZHFRTU1MdmdfOUpSRWl0TGlGMVF2aFFqa2tMdEZVclNIVjYwSk1YVVdyWlE2bGxYckl4WF96aG9QbWdFeTNPR1NCa3Y3N2tQdEdFM0ZY?oc=5",
+   "source": "trojmiasto.wyborcza.pl",
+   "published": "2026-12-05T05:50+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "pl",
+   "category": "ports",
+   "categories": [
+    "ports"
+   ],
+   "priority": "medium",
+   "score": 8,
+   "regions": [
+    "Baltic & Nordics"
+   ],
+   "tags": [
+    "baltic",
+    "baltic hub",
+    "baltyk",
+    "terminal"
+   ],
+   "summary": "Lider na Bałtyku jest jeden. Terminal Baltic Hub z symbolicznym rekordem i apetytem na więcej trojmiasto.wyborcza.pl",
+   "why": "Competitor or partner port development on the Baltic.",
    "summary_method": "feed"
   },
   {
@@ -337,6 +594,34 @@
    "summary_method": "extract"
   },
   {
+   "id": "2fcb7eb966f7",
+   "title": "Best Oasis Weekly Recycling Market Report, 4 December 2026",
+   "original_title": "Best Oasis Weekly Recycling Market Report, 4 December 2026",
+   "url": "https://www.hellenicshippingnews.com/best-oasis-weekly-recycling-market-report-4-december-2026/",
+   "source": "Hellenic Shipping News",
+   "published": "2026-12-04T22:00+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities",
+    "shipping"
+   ],
+   "priority": "low",
+   "score": 6,
+   "regions": [
+    "Asia"
+   ],
+   "tags": [
+    "prices",
+    "steel",
+    "vessel"
+   ],
+   "summary": "The Indian ship recycling market remains moderate, with a slight uptick in local steel prices. However, vessel arrivals remain negligible, with Source: Best Oasis Limited",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "extract"
+  },
+  {
    "id": "eb69edaff46a",
    "title": "Japan Imposes Tariffs of Up to 38% on South Korean Galvanized Steel Sheets, Steel 'Korea-Japan Matchup' Kicks Off in Earnest",
    "original_title": "Japan Imposes Tariffs of Up to 38% on South Korean Galvanized Steel Sheets, Steel 'Korea-Japan Matchup' Kicks Off in Earnest",
@@ -510,6 +795,33 @@
    "summary_method": "feed"
   },
   {
+   "id": "19fc094652de",
+   "title": "Ukraine's grain, pulse, flour exports drop 34% year-on-year - Interfax-Ukraine",
+   "original_title": "Ukraine's grain, pulse, flour exports drop 34% year-on-year - Interfax-Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VN1dkMk1XVEtxVW5qV2YwWjBXOTJoQUpXN2NUR09uX0tNLVVNOXlHQ2FkbDA4ZDh2S1FCWnlEZjVvcktDQUtIMkFOdXZNaGZpYTBSQjBlVUpyV1Z0aGc3c0Jyd9IBaEFVX3lxTE02YWFGX1NIaktmNnBXaGNEcVM3UkY5LUhPNzJGWEUzaTR2bnduYWswX3FiT2dQVXJhT0ZMZGVra1gxaUZpdWJXd01uWTlPZFBfYUJlc3VJZkxKR2ozQVdmeThvbzR2NkE1?oc=5",
+   "source": "Interfax-Ukraine",
+   "published": "2026-12-04T17:24+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities",
+    "geopolitics"
+   ],
+   "priority": "low",
+   "score": 5,
+   "regions": [
+    "Ukraine & Black Sea"
+   ],
+   "tags": [
+    "grain",
+    "ukraine"
+   ],
+   "summary": "Ukraine's grain, pulse, flour exports drop 34% year-on-year Interfax-Ukraine",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "feed"
+  },
+  {
    "id": "71dbd951a092",
    "title": "The German Interior Minister announces enhanced coordination to counter the Russian shadow fleet.",
    "original_title": "The German Interior Minister announces enhanced coordination to counter the Russian shadow fleet.",
@@ -650,6 +962,35 @@
    ],
    "summary": "Baltic Hub breaks 3 million TEU barrier as Gdańsk strengthens its grip on European container trade Breakbulk.News",
    "why": "Freight market or carrier development affecting vessel calls and rates. Involves a Polish port.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "b267ffda7707",
+   "title": "Shipping lines return to Suez as Houthi attacks on Saudi Arabia shadow G20",
+   "original_title": "Shipping lines return to Suez as Houthi attacks on Saudi Arabia shadow G20",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5QTHlRQnFQV3NxbG9NamJweDVsalM2R1Q1MkprWDZkVFFpQW9zcFJHTUsyRXh5S2tGWldQekxxVkdSZmdOeGc?oc=5",
+   "source": "Mereja",
+   "published": "2026-12-04T15:30+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "shipping"
+   ],
+   "priority": "medium",
+   "score": 11,
+   "regions": [
+    "Middle East"
+   ],
+   "tags": [
+    "attack",
+    "houthi",
+    "shipping",
+    "suez"
+   ],
+   "summary": "Shipping lines return to Suez as Houthi attacks on Saudi Arabia shadow G20 Mereja",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
    "summary_method": "feed"
   },
   {
@@ -912,6 +1253,33 @@
    "summary_method": "feed"
   },
   {
+   "id": "1a18d7c6e9af",
+   "title": "Hapag-Lloyd Suez Return: Freight Rates and Share Outlook",
+   "original_title": "Hapag-Lloyd Suez Return: Freight Rates and Share Outlook",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHYwcUNVQkw5SHFBZ2dOdzdERzJiNms4ekltVzNySm5DUUlMN1JwZ1k4bEduQ1d5cENyVGlQVGduNk00Mk5JQ185dEhmQW10b3FxbzltclM1X1ZxN0plWEJYQWZPU2ZkQU1QamFqX2R1RVZxWjFQUEZaSzR2WFUwTXg3MXE5Q2stSTYzd1V1bmo2b3VsRGNCSnJR?oc=5",
+   "source": "Admirals",
+   "published": "2026-12-04T12:58+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "shipping"
+   ],
+   "priority": "low",
+   "score": 7,
+   "regions": [
+    "Middle East"
+   ],
+   "tags": [
+    "freight rate",
+    "suez"
+   ],
+   "summary": "Hapag-Lloyd Suez Return: Freight Rates and Share Outlook Admirals",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
+   "summary_method": "feed"
+  },
+  {
    "id": "5d3d3ae1723c",
    "title": "P3 acquires four logistics parks",
    "original_title": "P3 acquires four logistics parks",
@@ -940,6 +1308,36 @@
    "summary": "P3 acquires four logistics parks EurobuildCEE",
    "why": "Consolidation move among ports, forwarders or rail operators that can shift competitive position.",
    "summary_method": "feed"
+  },
+  {
+   "id": "bd960a49c434",
+   "title": "Congestion bites, but early lunar new year boosts intra-Asia box rates",
+   "original_title": "Congestion bites, but early lunar new year boosts intra-Asia box rates",
+   "url": "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/",
+   "source": "The Loadstar",
+   "published": "2026-12-04T12:50+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "shipping",
+   "categories": [
+    "shipping",
+    "supplychain",
+    "geopolitics"
+   ],
+   "priority": "low",
+   "score": 6,
+   "regions": [
+    "Asia"
+   ],
+   "tags": [
+    "carrier",
+    "chinese",
+    "congestion",
+    "vessel"
+   ],
+   "summary": "Intra-Asia container rates have risen for a fourth consecutive week, as shippers stock up ahead of Chinese New Year on 6 February 2027. Drewry’s Intra-Asia Container Index rose 1% from 26 November, to $1,513 per 40ft, while weaker rates from Nhava Sheva and Ho Chi Minh City to Shanghai capped the overall gain Outbound routes from Shanghai continued posting gains, as retailers outside China stock up on festive goods. Shanghai–Kaohsiung prices jumped 17%, to $1,397 per 40ft, while Shanghai–Singapore and Shanghai–Nhava Sheva increased 5% and 3%, to $2,269 and $3,308 per 40ft, respectively. Congestion in Asian ports is supporting the freight market, with North and South-east Asia accounting for 34% and 11% of global port bottlenecks, according to Linerlytica. Chinese ecommerce platform Pinduoduo said congestion had delayed some shipments from China by preventing containers from being loaded on time. On Tuesday, X-Press Feeders enhanced its coverage between China and Indonesia with the launch of its Central China Java X-Press (CCJX) through a slot arrangement on a service of CMA CGM’s intra-Asia arm, CNC Line, and Cosco. The partners market this service the CN1/SIS1 X-Press Feeders’ participation has begun with slots on the 4,636 teu Zhong Gu Ji Nan.",
+   "why": "Freight market or carrier development affecting vessel calls and rates.",
+   "summary_method": "extract"
   },
   {
    "id": "06fc9f93808b",
@@ -1382,6 +1780,64 @@
    "summary_method": "feed"
   },
   {
+   "id": "22824d4a7f21",
+   "title": "[SMM Iron Ore Daily Review] Ports Shift to Inventory Buildup of 2.61 Million Mt, Iron Ore Consolidates at Highs",
+   "original_title": "[SMM Iron Ore Daily Review] Ports Shift to Inventory Buildup of 2.61 Million Mt, Iron Ore Consolidates at Highs",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQS0MwVDZ1eDN6ejU3dmVsWTM5NS1rV1FzVml2Y1c5SjhkemcyMnhBemIydk1pbEhvOFRXVjRmc29JQXpXWklwZzNqcFZjRDc2RUg4T1JrUHNia1ZxRW9QZU5mSDQxMkxzb3V3d1lrNUc0eDZoRERweUpPWHZ0TERqeGk3THZPRDhZZFVHeWJNOVYxMjIzOENmV0NGWWpkdHAtM3lsdXpSYmxjdzNRYjJHd2docGhLR3JSRFN2UGtXTVVCTHdZT2s5QkpJU2N6Z3Ewbmc3R2t2ZW5EdlBVdnBpSkVPeHY2X2k4LVozN245d3d2MlVDLXVRS1Z3dXpFWnJsZEtXbldUeGVXYWtnMmo4?oc=5",
+   "source": "Shanghai Metals Market",
+   "published": "2026-12-04T09:36+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "ports",
+    "commodities",
+    "supplychain"
+   ],
+   "priority": "medium",
+   "score": 9,
+   "regions": [
+    "Asia"
+   ],
+   "tags": [
+    "inventory",
+    "iron ore",
+    "port",
+    "ports"
+   ],
+   "summary": "[SMM Iron Ore Daily Review] Ports Shift to Inventory Buildup of 2.61 Million Mt, Iron Ore Consolidates at Highs Shanghai Metals Market",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "c92812552f1c",
+   "title": "Shipping, refining, and a deal with Dangote: Djibouti ports get ready to play in the big league",
+   "original_title": "Shipping, refining, and a deal with Dangote: Djibouti ports get ready to play in the big league",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQzcyZGdfNktMRmhZcFhoVVZSUGx6bUQ5enloenViYm4zZnJrWUs3Wk9pM3drSmw0aV9wcU1KNlNRaGFMQkk0NXpCRHgzdVhpM1RQTVR2RXNmTzUtOGZFelViYmR5bTVabXFQVTNLbmxGWmRGeS1ucGVhYzNtQVk1UGxZTjFIdXVXX2dPb25heC1OZEZJOW42b1N1c0NSSFh0WEw1LU5OUWtkMjY0amVDLTFFRTV5dWFWTTRwT3VVLW1aWWNjUGo4eFNIVlRZZw?oc=5",
+   "source": "The Africa Report",
+   "published": "2026-12-04T09:32+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "ports",
+   "categories": [
+    "ports",
+    "shipping"
+   ],
+   "priority": "low",
+   "score": 6,
+   "regions": [
+    "Africa"
+   ],
+   "tags": [
+    "port",
+    "ports",
+    "shipping"
+   ],
+   "summary": "Shipping, refining, and a deal with Dangote: Djibouti ports get ready to play in the big league The Africa Report",
+   "why": "Competitor or partner port development on the Baltic.",
+   "summary_method": "feed"
+  },
+  {
    "id": "44b9490622fd",
    "title": "Baltic Hub tops 3m TEU for first time as expansion pays off",
    "original_title": "Baltic Hub tops 3m TEU for first time as expansion pays off",
@@ -1785,6 +2241,33 @@
    "summary_method": "feed"
   },
   {
+   "id": "2ba7a3d74112",
+   "title": "African shipowner in talks to add container vessel as fleet expands",
+   "original_title": "African shipowner in talks to add container vessel as fleet expands",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUZVTGY3djhMN3hpcndoc240TlY2MEdmQl92RWQ2bmRtaEthR0NLX2o4TFkzRGd1b0duVXJ4RHdneTFCNlBNdjY3Q0syU19QUWcwVS15VWtMc3pYeEhqcXNNTHFYVEFuNTBkRWJaQ3JuTzltRjU3MWlTdmlqaG10THdlVmlGMFJjSVpDTW9zYjBZZ0ItRHBKYUJNS3l5SXA2cUZVN0pyRUVEYlFacDFCMDZIYndreXc1R1F2QUJ3?oc=5",
+   "source": "TradeWinds News",
+   "published": "2026-12-03T23:06+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "shipping",
+   "categories": [
+    "shipping"
+   ],
+   "priority": "low",
+   "score": 5,
+   "regions": [
+    "Africa"
+   ],
+   "tags": [
+    "fleet",
+    "shipowner",
+    "vessel"
+   ],
+   "summary": "African shipowner in talks to add container vessel as fleet expands TradeWinds News",
+   "why": "Freight market or carrier development affecting vessel calls and rates.",
+   "summary_method": "feed"
+  },
+  {
    "id": "748d0641ae8b",
    "title": "Shadow Fleet Tankers Divert Around Great Britain to Avoid the English Channel",
    "original_title": "Shadow Fleet Tankers Divert Around Great Britain to Avoid the English Channel",
@@ -2147,6 +2630,64 @@
    "summary_method": "extract"
   },
   {
+   "id": "f04eebbe89c1",
+   "title": "Poland exempted from migrant relocations by EU for a further year",
+   "original_title": "Poland exempted from migrant relocations by EU for a further year",
+   "url": "https://notesfrompoland.com/2026/12/03/poland-exempted-from-migrant-relocations-by-eu-for-a-further-year/",
+   "source": "Notes from Poland",
+   "published": "2026-12-03T16:48+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "supplychain",
+   "categories": [
+    "supplychain",
+    "regulation"
+   ],
+   "priority": "low",
+   "score": 6,
+   "regions": [
+    "Poland",
+    "EU institutions"
+   ],
+   "tags": [
+    "eu ",
+    "ministry",
+    "poland",
+    "relocat"
+   ],
+   "summary": "Notes from Poland is run by a small editorial team and is published by an independent, non-profit foundation that is funded through donations from our readers. Poland has been exempted for another year from having to accept relocated migrants from other European Union countries under the EU’s migration pact. Zgodnie z osiągniętym porozumieniem państw członkowskich UE, Polska została zwolniona z mechanizmu solidarnościowego w ramach paktu migracyjnego – nie będziemy ani przyjmować… pic.twitter.com/28FV1ma3FQ The EU Pact on Migration and Asylum was adopted last year – despite opposition from Poland – and began to go into force this year. They can do so by taking in a certain number of asylum applicants from those countries, or by paying €20,000 (or the equivalent in in-kind support) for each person they do not take. Bulgaria applied for and received a partial exemption, meaning it will be asked to accept only 10 relocated asylum applicants (out of a total of 30,000 being transferred in the EU as a whole in 2027). As was also the case last year, Poland has also been named among a larger group of 15 countries classified as “at risk of migratory pressure”.",
+   "why": "Shift in trade routes, sourcing or logistics demand that can change cargo volumes through Polish ports and corridors.",
+   "summary_method": "extract"
+  },
+  {
+   "id": "53f47a695791",
+   "title": "US blockade of Iranian ports diverts 163 commercial vessels as CENTCOM maintains maritime restrictions",
+   "original_title": "US blockade of Iranian ports diverts 163 commercial vessels as CENTCOM maintains maritime restrictions",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSHNuLXlrY0c5YlJtSTVrcEpmR3ZWdzNPVE5VbkIxelVaVi01Nk02T0lqdUFISFZzMDlXalhtQXp1R2NFbk5sUk5wR1paZDRuaVNrUng3RGVFX201ajV4OHNHYkdXOGtuY3ZoYmh2NVVmLXpUYTl3YndGQW9ZSmFvQ0p4d0YzdkFlekxYV1dGTGloa3RVYkg2QVhHWmFFWEFINHpWbTRiMWdtUkMxN1JQNjR2VEc1aTJjREVYVWZPaW9IbnJzRjhENVJnUjVscllKU2hBQ0xn?oc=5",
+   "source": "Business Upturn",
+   "published": "2026-12-03T16:31+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "ports",
+   "categories": [
+    "ports",
+    "shipping"
+   ],
+   "priority": "low",
+   "score": 6,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "port",
+    "ports",
+    "vessel"
+   ],
+   "summary": "US blockade of Iranian ports diverts 163 commercial vessels as CENTCOM maintains maritime restrictions Business Upturn",
+   "why": "Competitor or partner port development on the Baltic.",
+   "summary_method": "feed"
+  },
+  {
    "id": "162ad15b4731",
    "title": "Met Coal Exit List: Developers Plan 581Mt Capacity Growth as Green Steel Advances - News and Statistics",
    "original_title": "Met Coal Exit List: Developers Plan 581Mt Capacity Growth as Green Steel Advances - News and Statistics",
@@ -2346,6 +2887,63 @@
    ],
    "summary": "Baltic Hub z rekordem. Pękło 3 mln TEU GospodarkaMorska.pl",
    "why": "Freight market or carrier development affecting vessel calls and rates. Involves a Polish port.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "0d7a8ea8e99d",
+   "title": "First Shift: Shipping risk and new rules reshape 2027 planning",
+   "original_title": "First Shift: Shipping risk and new rules reshape 2027 planning",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMU1lQ2JQZ1ZFZGw2QVRPX3dzd2Z1Uy1ybjhNblYyM0ZMNS1HYTEyUEd5aE9nUVBEa2hfakx1SVRzd1FOSzdEUWk1RVRYay1MYXRpV1dJNnZJLTNtRHpvMzZxcC1LZzFRZF9nSlh1ZTh1SmwtSEZyZkFqVXlwcUJkdnRjLWtoTnBncnRYREpVWkV5REVq?oc=5",
+   "source": "Supply Chain Management Review",
+   "published": "2026-12-03T14:06+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "supplychain",
+   "categories": [
+    "shipping",
+    "supplychain"
+   ],
+   "priority": "low",
+   "score": 6,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "shipping",
+    "supply chain"
+   ],
+   "summary": "First Shift: Shipping risk and new rules reshape 2027 planning Supply Chain Management Review",
+   "why": "Shift in trade routes, sourcing or logistics demand that can change cargo volumes through Polish ports and corridors.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "5919a5be6f01",
+   "title": "MSC to raise container shipping rates from Asia to Black Sea ports",
+   "original_title": "MSC to raise container shipping rates from Asia to Black Sea ports",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYktfUUItR1podTdYREV1WFNuQTdjVUJjMjZVMGVPdE1HRFJvb2hhMEVVS0ppRkFGX2pVZC16WE9TVHJ4bXZCMENMOERmdGhzMXQ0ZGVFTGtYVm13Y2FKbUlNczJoVWxhVFNXY0Z4QS1lNEt5WFg1TmtSd3BQdXBqVGdfSjNFTUlnV1U2M3N3eHozS0U1SVMwcWx6NlkxQ29mNEVROA?oc=5",
+   "source": "УкрАгроКонсалт",
+   "published": "2026-12-03T14:00+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "ports",
+    "geopolitics",
+    "shipping"
+   ],
+   "priority": "medium",
+   "score": 10,
+   "regions": [
+    "Ukraine & Black Sea"
+   ],
+   "tags": [
+    "black sea",
+    "port",
+    "ports",
+    "shipping"
+   ],
+   "summary": "MSC to raise container shipping rates from Asia to Black Sea ports УкрАгроКонсалт",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
    "summary_method": "feed"
   },
   {
@@ -3246,6 +3844,36 @@
    "summary_method": "feed"
   },
   {
+   "id": "cd21c3966999",
+   "title": "Another Liberia-flagged vessel carrying 2 Indian seafarers attacked in Hormuz, all crew safe: Shipping Minister",
+   "original_title": "Another Liberia-flagged vessel carrying 2 Indian seafarers attacked in Hormuz, all crew safe: Shipping Minister",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVEQ2ckJLVXg2eDRBbWRMSmMtNi1ZQTI0YnJtMDZoUm9ZdVVZWVJRcXBJOURPTGVWRXpEQVpaVHJPSW50eFF1bXFobnBoN2t0NUVFSDBHaEtsbngzZ1Jqb0FVOVdsRTdBMmY3VUtaZEllUWtaSlhkRXVlTGNTbEJIWmlsa1VYNFpMQ1MwcDRpWkZJTUdLam96bVphUFgyZURfZUZzdE5INEtGMW1rNkJsU2kzSk1GNUxIRlZYdDRZbEVXZzNRS1JHRC1YQjNySS12U0J3SU9qUTJmdjJVTnF6XzZDZw?oc=5",
+   "source": "India Shipping News",
+   "published": "2026-12-03T01:36+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "shipping"
+   ],
+   "priority": "medium",
+   "score": 10,
+   "regions": [
+    "Middle East",
+    "Asia"
+   ],
+   "tags": [
+    "attack",
+    "hormuz",
+    "shipping",
+    "vessel"
+   ],
+   "summary": "Another Liberia-flagged vessel carrying 2 Indian seafarers attacked in Hormuz, all crew safe: Shipping Minister India Shipping News",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
+   "summary_method": "feed"
+  },
+  {
    "id": "5195d3290271",
    "title": "Grain Prices Rise as Corn Breaks November High and Soybeans Gain",
    "original_title": "Grain Prices Rise as Corn Breaks November High and Soybeans Gain",
@@ -3325,6 +3953,32 @@
    ],
    "summary": "Deutsche Asset Management Completes Peakside Acquisition, Expands European Property Business CEO Magazyn",
    "why": "Consolidation move among ports, forwarders or rail operators that can shift competitive position.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "70b2c01c46ac",
+   "title": "Komisarz UE ds. energii w terminalu T5. O przyszłości offshore na Bałtyku",
+   "original_title": "Komisarz UE ds. energii w terminalu T5. O przyszłości offshore na Bałtyku",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1RwcDRyc2s5YjYtU1hwdE1nMUN2dzNmTVNRVWVhWE9BWVFwa3JZMVNTelUzbjdzTVZZSk40NmZncmFZZVRvWHRvV19ma2xSRGJOZktobVY1ZjdzUXNKZVMyWklNejBTT3ZXUGlUTzVwUUVjc25QbC1kMGJOMDYtTDVLRUpwTDh6OWZEQ085Y1BPM0tObHlLdmVjVzZVNWhyMk5tRGZIaVFBOE8tbmdZSDRvN3U?oc=5",
+   "source": "PortalMorski.pl",
+   "published": "2026-12-02T19:31+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "pl",
+   "category": "ports",
+   "categories": [
+    "ports"
+   ],
+   "priority": "low",
+   "score": 5,
+   "regions": [
+    "Baltic & Nordics"
+   ],
+   "tags": [
+    "baltyk",
+    "terminal"
+   ],
+   "summary": "Komisarz UE ds. energii w terminalu T5. O przyszłości offshore na Bałtyku PortalMorski.pl",
+   "why": "Competitor or partner port development on the Baltic.",
    "summary_method": "feed"
   },
   {
@@ -3738,6 +4392,35 @@
    "summary_method": "extract"
   },
   {
+   "id": "296b3b4153e0",
+   "title": "Can Ukraine win back its share of the EU corn market this winter?",
+   "original_title": "Can Ukraine win back its share of the EU corn market this winter?",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTk5Oc2RGMk1ONlktSXpKUkRwYm1IaGRmdl8wc3pEY1M3MXpNQVpfYm8zUEIzMmcxSlBLdlV0V3lib0dvU1JWUmdLLTlCQ2tNT3FCX29meHFabHQ4dllKWEptbXZYdGFyWVBKNWpOU09MM0R1QmUzN05uM1hNQ2x3aENURGlCbnZBRjlMcDJLY3VmcnFSa0RJbkhLN19PdHZ4WHc?oc=5",
+   "source": "УкрАгроКонсалт",
+   "published": "2026-12-02T13:12+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities",
+    "geopolitics"
+   ],
+   "priority": "low",
+   "score": 6,
+   "regions": [
+    "Ukraine & Black Sea",
+    "EU institutions"
+   ],
+   "tags": [
+    "corn",
+    "eu ",
+    "ukraine"
+   ],
+   "summary": "Can Ukraine win back its share of the EU corn market this winter? УкрАгроКонсалт",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "feed"
+  },
+  {
    "id": "14855e79a2a8",
    "title": "Gdynia eyes 25 million tonne port expansion amid road and rail challenges",
    "original_title": "Gdynia eyes 25 million tonne port expansion amid road and rail challenges",
@@ -3824,6 +4507,32 @@
    ],
    "summary": "European port organizations urge EU to protect workers under maritime ETS revision safety4sea",
    "why": "Rule change that may alter compliance costs or market access for Polish port and logistics operators.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "626ed3de1438",
+   "title": "Terminal Portu Polska poczeka na wykonawcę. Firmy budowlane zgłaszają zastrzeżenia - Architektura-murator",
+   "original_title": "Terminal Portu Polska poczeka na wykonawcę. Firmy budowlane zgłaszają zastrzeżenia - Architektura-murator",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZXZtWHpxUmpzOEhsRXVtazU2NWFVX2xKYkRQSDdwcVUySlpOck5Dcm9HVGpfa1J3TGpKS2JFel9XQi1famZzOWZJZFNlQkx0VlFocVd6NjExTkItX1RwZTJpaDV0RWlYVXBhd0FfUUZKM2M2VktjLVk4RmhHNUxKMFZ6WG8xWi1sNnJIcDZraHJZazBqWjFFUWp4VnJwSzJ5T0Q4ZnJhNHYwLUhqR2xsYlRTZU95SWJ5d0xBV3AyZ2swRWM3UlB5SU1XSWxwcHRYV0tjYXVRc1Z4NHd4U1h5LWJwaWozcnlnVmVQQUpBUEh0ZUhEV1hlSnVhSWFZdw?oc=5",
+   "source": "Architektura-murator",
+   "published": "2026-12-02T11:16+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "pl",
+   "category": "ports",
+   "categories": [
+    "ports"
+   ],
+   "priority": "low",
+   "score": 5,
+   "regions": [
+    "Poland"
+   ],
+   "tags": [
+    "polska",
+    "terminal"
+   ],
+   "summary": "Terminal Portu Polska poczeka na wykonawcę. Firmy budowlane zgłaszają zastrzeżenia Architektura-murator",
+   "why": "Competitor or partner port development on the Baltic.",
    "summary_method": "feed"
   },
   {
@@ -3948,6 +4657,33 @@
    "summary_method": "feed"
   },
   {
+   "id": "a53b5b77298a",
+   "title": "EUROFER: CBAM Revision Delivers Progress but Leaves Steel-Containing Goods Exposed - News and Statistics",
+   "original_title": "EUROFER: CBAM Revision Delivers Progress but Leaves Steel-Containing Goods Exposed - News and Statistics",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaFZySkdkaWlmY3lWSF9YekZnNjNxYklsMHJMcXkwOHkyZkk3VU5abHlBdnBTWlV0QVFyOWpsUUNXejRURkxDbkJOQ3VuUzc5VUczWmxoazFwQlpIOVVkOTNIa1M5cVlYZW1mc2tWZEUxWkltSzFoX2k5anVCeU1QX2hBRUltZEhY?oc=5",
+   "source": "IndexBox",
+   "published": "2026-12-02T10:30+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities",
+    "regulation"
+   ],
+   "priority": "low",
+   "score": 7,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "cbam",
+    "steel"
+   ],
+   "summary": "EUROFER: CBAM Revision Delivers Progress but Leaves Steel-Containing Goods Exposed - News and Statistics IndexBox",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "feed"
+  },
+  {
    "id": "329e76024467",
    "title": "Oil Prices Advance as Strait of Hormuz Shipping Attacks Renew Supply Concerns",
    "original_title": "Oil Prices Advance as Strait of Hormuz Shipping Attacks Renew Supply Concerns",
@@ -3979,6 +4715,33 @@
    "summary_method": "feed"
   },
   {
+   "id": "600b5cdf76fa",
+   "title": "Russia expands Arctic wheat exports with 600,000-tonne Murmansk deal",
+   "original_title": "Russia expands Arctic wheat exports with 600,000-tonne Murmansk deal",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV1ZiVWNFRWctRFBKWjktS3NIOEtUTkp0b2x5QXZoQVZBbXFFNFZoUVpvODBzSlVHX3BtT3hnMW1STkJMZ3F5Q1hhNHR6S2YyZ05kM1pnV2xtcEVGQmhmLUdZM3lpVFI0bFFCZ0VjNFpyYy1fbm1Rdm01UTY1OGljcG9kWkRuUGEzUExmRWpuc0N0djMzRUZhUENRZzJxX0ZYdktOM0R0MA?oc=5",
+   "source": "Miller Magazine",
+   "published": "2026-12-02T10:11+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities",
+    "geopolitics"
+   ],
+   "priority": "low",
+   "score": 6,
+   "regions": [
+    "Russia & Belarus"
+   ],
+   "tags": [
+    "russia",
+    "wheat"
+   ],
+   "summary": "Russia expands Arctic wheat exports with 600,000-tonne Murmansk deal Miller Magazine",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "feed"
+  },
+  {
    "id": "ba8f4c1897a9",
    "title": "PGE stawia na port w Gdańsku przy budowie kolejnych morskich farm wiatrowych",
    "original_title": "PGE stawia na port w Gdańsku przy budowie kolejnych morskich farm wiatrowych",
@@ -4003,6 +4766,33 @@
    ],
    "summary": "PGE stawia na port w Gdańsku przy budowie kolejnych morskich farm wiatrowych Investmap.pl",
    "why": "Competitor or partner port development on the Baltic.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "26a1f0ea695d",
+   "title": "GMK Center launches new product “Ukraine Steel Market Intelligence”",
+   "original_title": "GMK Center launches new product “Ukraine Steel Market Intelligence”",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUXl5eS0wUlBVOGRWVHVkY3NnTUloU1RpR194N3VrLUw4RC1XM0VVQ2lrS2paODJpZkpDZnVqUmRqYm9MNTFrc2RJRE9raG5FTndDOWFhWkNBUnBVWUNIa2Ffak4zczhXRkQ3aGJQVWlhNVp6cU9kQjRudUJyc2J1U0FlbzN3NTVKLUhUbXJaYzNHYzNreXJSaEdJVQ?oc=5",
+   "source": "GMK Center",
+   "published": "2026-12-02T09:44+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities",
+    "geopolitics"
+   ],
+   "priority": "low",
+   "score": 5,
+   "regions": [
+    "Ukraine & Black Sea"
+   ],
+   "tags": [
+    "steel",
+    "ukraine"
+   ],
+   "summary": "GMK Center launches new product “Ukraine Steel Market Intelligence” GMK Center",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
    "summary_method": "feed"
   },
   {
@@ -6438,6 +7228,34 @@
    "summary_method": "feed"
   },
   {
+   "id": "f728125a0c85",
+   "title": "A Growing, Aging Global Fleet Faces a New Era of Shipping Disruption",
+   "original_title": "A Growing, Aging Global Fleet Faces a New Era of Shipping Disruption",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjBQUkpFX0tydWhZN0F1S291R3FNUE1fbVNJUUJiT0N0UlNmdXExam9RcXVTVGt1ZWctamd3Z0V2LTJOZm9qcUN5ZVVzZFk4bVhrNjdCTno3dG9qdlhXM1lRQmdhOFczbzFIa3czVFVkRlpzWDR0NVI2V2gwcXM4aGpaOFo3ZTc4NXcxTkFnNVVyZlU?oc=5",
+   "source": "gCaptain",
+   "published": "2026-11-30T15:21+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "shipping",
+   "categories": [
+    "shipping",
+    "supplychain"
+   ],
+   "priority": "low",
+   "score": 5,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "disruption",
+    "fleet",
+    "shipping"
+   ],
+   "summary": "A Growing, Aging Global Fleet Faces a New Era of Shipping Disruption gCaptain",
+   "why": "Freight market or carrier development affecting vessel calls and rates.",
+   "summary_method": "feed"
+  },
+  {
    "id": "028cb4aafdb1",
    "title": "Exclusive-Ukraine considers grain transit by rail through Belarus to Baltic, sources say - Euronext Markets: Real-time Stock Market Data | live",
    "original_title": "Exclusive-Ukraine considers grain transit by rail through Belarus to Baltic, sources say - Euronext Markets: Real-time Stock Market Data | live",
@@ -6550,6 +7368,33 @@
     "terminal"
    ],
    "summary": "Cheniere sanctions phase one expansion at Sabine Pass LNG terminal Upstream Online",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "1103e0803576",
+   "title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
+   "original_title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXlzWmNTNWc5ek04RUg1UncxSGRTa3B0Qmg5QkVNR2IxQl9NQ3hQT1FYNFlOendtVzJHZDkxUWZTbFRIcmZGWG92cV8tN3VyOW1vallCcXM0SllZbU0zTUFJb0ZPQXlMNEs2YkVHTEU1alFWejZqdlk1T1JGanZGemRZX0RMZXdwdFg1eEstVWt1MG9yc0N1Q1BCbE8tdnBQWWdwbnJTZG5jSlM0?oc=5",
+   "source": "FreightWaves",
+   "published": "2026-11-30T14:47+00:00",
+   "added": "2026-12-05T21:35+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "shipping"
+   ],
+   "priority": "low",
+   "score": 5,
+   "regions": [
+    "Middle East"
+   ],
+   "tags": [
+    "hormuz",
+    "shipping"
+   ],
+   "summary": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast FreightWaves",
    "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
    "summary_method": "feed"
   },
@@ -16421,853 +17266,6 @@
    "summary": "Petrobras’ shipping and logistics subsidiary Transpetro carried out the first B30 bunkering operation at Brazil’s Port of Suape on 22 November. Transpetro supplied 520 mt of B30 to the crude oil tanker Castro Alves, which is part of its own fleet. The blend comprised 30% biofuel and 70% VLSFO, and was delivered by barge at the port’s Liquid Bulk Pier 3B. Suape has also become the only port in the country’s North and Northeast regions to supply biofuel bunker blends, according to Armando Monteiro Bisneto, director-president of the Suape Port and Industrial Complex. Petrobras plans to introduce biofuel bunkering at the ports of Rio Grande, Santos and São Sebastião through 2026 and 2027. Ahead of the first delivery, the tanker Queen of Doria delivered blending components to Suape on 11 November, sufficient to produce up to 8,000 mt of B30. The cargo included B100 biodiesel sourced from Aratu, Bahia, and VLSFO, according to the port authority. “The project aims to expand the infrastructure for supplying Petrobras fleets with fuel blends containing renewable components and thereby reduce the carbon intensity of maritime transport,” the port authority said. Source: By Konica Bhatt, ENGINE, https://www.engine.online/news/",
    "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
    "summary_method": "extract"
-  },
-  {
-   "id": "1f74c2e31168",
-   "title": "PSA Vietnam And Lach Huyen International Logistics & Industrial Park Break Ground For New Container Terminal In Hai Phong",
-   "original_title": "PSA Vietnam And Lach Huyen International Logistics & Industrial Park Break Ground For New Container Terminal In Hai Phong",
-   "url": "https://www.hellenicshippingnews.com/psa-vietnam-and-lach-huyen-international-logistics-industrial-park-break-ground-for-new-container-terminal-in-hai-phong/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-11-25T18:00+00:00",
-   "added": "2026-11-25T20:41+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports",
-    "shipping"
-   ],
-   "priority": "medium",
-   "score": 10,
-   "regions": [
-    "Asia"
-   ],
-   "tags": [
-    "container terminal",
-    "logistics",
-    "port",
-    "terminal",
-    "teu"
-   ],
-   "summary": "PSA Vietnam (PSA) and Lach Huyen International Logistics & Industrial Park (LHF) marked the groundbreaking of their new container terminal at Lach Huyen, Hai Phong, North Vietnam on 23 November 2026. With an annual handling capacity of 4.7 million twenty-foot equivalent units (TEUs), the terminal will strengthen North Vietnam’s port infrastructure and connectivity to global markets. Operating as Haiphong Xuan Cau PSA International Container Terminal (HXPICT), the terminal combines PSA’s port management expertise and global network with LHF’s industrial park and hinterland assets. Together, this forms an integrated ecosystem that connects North Vietnam’s hinterland with the terminal and PSA’s global network. Nelson Quek, Regional CEO, Southeast Asia, PSA International, said, “The development of HXPICT is an important milestone in advancing PSA’s Node to Network strategy, which seeks to connect ports and supply chain hubs into an integrated global network. This collaboration strengthens PSA’s presence in North Vietnam and expands our network across key markets and trade routes, enabling us to better connect regional markets with global trade flows.",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "679bfb74cd41",
-   "title": "Weekly Vessel Valuations Report, November 24 2026",
-   "original_title": "Weekly Vessel Valuations Report, November 24 2026",
-   "url": "https://www.hellenicshippingnews.com/weekly-vessel-valuations-report-november-24-2026/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-11-25T18:00+00:00",
-   "added": "2026-11-25T20:41+00:00",
-   "lang": "en",
-   "category": "shipping",
-   "categories": [
-    "shipping",
-    "commodities"
-   ],
-   "priority": "medium",
-   "score": 10,
-   "regions": [
-    "Asia",
-    "Oceania"
-   ],
-   "tags": [
-    "bulker",
-    "capesize",
-    "shipping",
-    "vessel"
-   ],
-   "summary": "Capesize Ever Ability (180,100 DWT, Oct 2011, Qingdao Beihai Shipbuilding Heavy Industry) sold to H Line Shipping for USD 39.7 mil (SS/DD passed), VV Value USD 36.44 mil. Kamsarmax Taho Australia (81,900 DWT, Oct 2019, Oshima) sold by Ta Ho Maritime for USD 38.0 mil, VV Value USD 38.42 mil. Supramax Tony Smith (57,000 DWT, Mar 2011, Qingshan Shipyard) sold by Allseas Marine for USD 15.5 mil, VV Value USD 14.85 mil. Handysize Danae (40,000 DWT, Sep 2022, Shin Kochi) sold by KN Maritime for USD 34.5 mil, VV Value USD 35.41 mil. MR2 values edged higher as secondhand prices held firm. MR2 Pyxis Karteria (46,700 DWT, Mar 2013, Hyundai Mipo) sold by Pyxis Tankers for USD 37.0 mil (DD passed), VV Value USD 35.41 mil. MR2 Tokyo (46,500 DWT, Jul 2009, Naikai Setoda) sold to Velos Tankers for USD 27.5 mil, VV Value USD 23.38 mil. Handysize and Sub Panamax values edged higher as the container S&P market stayed active, with a shortage of vessels for sale keeping buyers focused on older tonnage and Chinese built resales. Handysize Hull 357 and Hull 358 (1,800 TEU, Feb and Mar 2027, Huanghai Shipbuilding) sold en bloc by Cosmoship for USD 42.0 mil each, VV Value USD 40.78 mil and USD 40.49 mil respectively.",
-   "why": "Freight market or carrier development affecting vessel calls and rates.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "22ff48d78298",
-   "title": "Diana Shipping Inc. Announces Key Leadership Appointment and Organizational Changes to Support its Long-Term Strategy",
-   "original_title": "Diana Shipping Inc. Announces Key Leadership Appointment and Organizational Changes to Support its Long-Term Strategy",
-   "url": "https://www.hellenicshippingnews.com/diana-shipping-inc-announces-key-leadership-appointment-and-organizational-changes-to-support-its-long-term-strategy/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-11-25T18:00+00:00",
-   "added": "2026-11-25T20:41+00:00",
-   "lang": "en",
-   "category": "shipping",
-   "categories": [
-    "shipping"
-   ],
-   "priority": "medium",
-   "score": 9,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "charter",
-    "dry bulk",
-    "shipping",
-    "vessel"
-   ],
-   "summary": "Diana Shipping Inc., a global shipping company specializing in the ownership and bareboat charter-in of dry bulk vessels, today announced key changes to its leadership structure, including the appointment of Christos Tsakonas as Chief Investments and Strategy Officer effective November 23, 2026. Tsakonas will be responsible for overseeing the Company’s investment strategy and financing activities, reporting directly to Semiramis Paliou, Director and Chief Executive Officer of Diana Shipping Inc. He brings to Diana extensive experience in shipping finance, investment banking and strategic leadership, together with an in-depth understanding of the global shipping industry and its financial markets. As part of the Company’s evolution of the leadership structure, effective March 1, 2027, Ioannis Zafirakis will step down from his position as President of the Company and transition to an advisory role. Commenting on the changes, Semiramis Paliou, Director and Chief Executive Officer of Diana Shipping Inc., said: “Our strategy and priorities remain unchanged. These organizational changes reflect an evolution of our leadership structure, bringing together complementary experience and expertise to support Diana’s continued development and long-term objectives. Christos brings significant international shipping finance and strategic experience, while Ioannis’s ongoing involvement ensures Diana continues to benefit from his strong knowledge of the Company.",
-   "why": "Freight market or carrier development affecting vessel calls and rates.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "eddd7578b9f9",
-   "title": "Imported iron ore margins increased on firmer port spot prices – Shanghai Metals Market (SMM)",
-   "original_title": "Imported iron ore margins increased on firmer port spot prices – Shanghai Metals Market (SMM)",
-   "url": "https://www.hellenicshippingnews.com/imported-iron-ore-margins-increased-on-firmer-port-spot-prices-shanghai-metals-market-smm/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-11-25T18:00+00:00",
-   "added": "2026-11-25T20:41+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities",
-    "ports"
-   ],
-   "priority": "low",
-   "score": 6,
-   "regions": [
-    "Asia"
-   ],
-   "tags": [
-    "iron ore",
-    "port",
-    "prices"
-   ],
-   "summary": "The average imported iron ore margin rose from -8.78 yuan/mt to -4.30 yuan/mt. The increase was mainly driven by higher port spot prices. On the supply side, domestic ore concentrators in the Tangshan area have made no clear progress in resuming production. Iron ore concentrate supply remained tight, and local prices were largely stable. On the demand side, SMM data showed hot metal output lost to blast furnace maintenance was 1.8182 million mt in the week ended November 20, down 6,400 mt week-on-week, with maintenance largely unchanged. Rigid demand for iron ore remained supported. High port inventories continued to cap upside. Iron ore prices are likely to stay range-bound with a firmer bias in the short term, but gains are expected to be limited. The market will watch the pace of mill winter restocking and changes in port inventories.",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "e924dbbcaa6a",
-   "title": "Glencore taps former CEO’s nephew to lead coal unit",
-   "original_title": "Glencore taps former CEO’s nephew to lead coal unit",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fNmlWRUJva3VNdFFNRm1yQ2ZhMlV3QUpZaDlvWUFKdXk2QUtvZXNFX0JiLUdZNmlpNlJteEZkaUFIOFlQVjI5MGE2UnJMRkhlVlh1MGo1T2VBT19OVGh6a3UwSWRvZDhIZ1Y5NU9ZMHREUDRRaHplamFKekZaNjA?oc=5",
-   "source": "Mining.com",
-   "published": "2026-11-25T17:53+00:00",
-   "added": "2026-11-29T01:52+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities"
-   ],
-   "priority": "low",
-   "score": 4,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "coal"
-   ],
-   "summary": "Glencore taps former CEO’s nephew to lead coal unit Mining.com",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "14b17ede18f0",
-   "title": "IMO Sounds Alarm Over Shortage of Training Berths for Future Seafarers",
-   "original_title": "IMO Sounds Alarm Over Shortage of Training Berths for Future Seafarers",
-   "url": "https://gcaptain.com/imo-sounds-alarm-over-shortage-of-training-berths-for-future-seafarers/",
-   "source": "gCaptain",
-   "published": "2026-11-25T17:31+00:00",
-   "added": "2026-11-25T20:41+00:00",
-   "lang": "en",
-   "category": "supplychain",
-   "categories": [
-    "ports",
-    "shipping",
-    "supplychain"
-   ],
-   "priority": "low",
-   "score": 6,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "berth",
-    "shipping",
-    "shortage"
-   ],
-   "summary": "The International Maritime Organization (IMO) is calling on shipping companies to make more training berths available to cadets, highlighting a longstanding disconnect between the industry’s need for qualified seafarers and the lack of opportunities for young people to gain the sea time required to enter the profession. In many developing countries, aspiring officers complete their shore-based maritime education only to spend years waiting for an onboard training placement, even as shipping companies struggle to recruit qualified personnel. In an announcement Tuesday, the IMO outlined efforts to expand its NextWave Seafarers initiative, which aims to address the bottleneck through cooperation between governments, shipowners and maritime training institutions. More than 80 participants representing over 25 countries gathered at IMO headquarters in London on November 20 to formally launch the second phase of the initiative and explore ways to increase the availability of onboard training opportunities. The second phase aims to train at least 30 additional cadets, with women accounting for half of participants. The IMO also wants to recruit at least five shipping companies to provide training berths, laying the groundwork for a wider international partnership. The workshop examined practical barriers to cadet placements, including visa restrictions complicating crew changes, as well as the importance of providing a safe and supportive working environment for young seafarers entering the industry.",
-   "why": "Shift in trade routes, sourcing or logistics demand that can change cargo volumes through Polish ports and corridors.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "7d964a42116b",
-   "title": "Red Sea and Indian Ocean Nations Advance Plans for Combined Maritime Security Force",
-   "original_title": "Red Sea and Indian Ocean Nations Advance Plans for Combined Maritime Security Force",
-   "url": "https://gcaptain.com/red-sea-and-indian-ocean-nations-advance-plans-for-combined-maritime-security-force/",
-   "source": "gCaptain",
-   "published": "2026-11-25T17:30+00:00",
-   "added": "2026-11-25T20:41+00:00",
-   "lang": "en",
-   "category": "geopolitics",
-   "categories": [
-    "geopolitics",
-    "shipping"
-   ],
-   "priority": "low",
-   "score": 6,
-   "regions": [
-    "Middle East",
-    "Asia"
-   ],
-   "tags": [
-    "red sea",
-    "security",
-    "shipping"
-   ],
-   "summary": "An EUNAVFOR warship escorts a CMA CGM containership in the Red Sea as part of the EU's Operation ASPIDES. Photo courtesy EUNAVFOR Countries bordering the Red Sea and Western Indian Ocean are moving toward establishing a combined maritime task force to combat piracy, strengthen regional security and protect commercial shipping across some of the world’s most strategically important waterways. The International Maritime Organization (IMO) announced that signatories to the Djibouti Code of Conduct and its Jeddah Amendment have adopted a new Regional Maritime Security Strategy and agreed to advance plans for a Combined Maritime Task Force (CMTF). The proposed task force would build on existing national and regional maritime security capabilities, improving coordination among participating countries. The initiative comes amid persistent threats to commercial shipping in the Red Sea and renewed concerns over piracy off the Horn of Africa, underscoring the need for greater regional cooperation in protecting international trade and seafarers. The broader security strategy covers the Western Indian Ocean, Gulf of Aden and Red Sea. Originally adopted in 2009 in response to Somali piracy, the Djibouti Code of Conduct was expanded in 2017 through the Jeddah Amendment to address a wider range of maritime security threats.",
-   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "0f8fe07b17ca",
-   "title": "FG begins N1.45tn ports upgrade, targets 20,000 jobs",
-   "original_title": "FG begins N1.45tn ports upgrade, targets 20,000 jobs",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHRjB2WU00NW5XbXFmMVFKZ1RFcHAtLTBtel9OT0FNTTdERl9CeWdlMXhzc0ZWam1yNTlubmZfNUtmenpkbWFKZElYek5Zc1dkVHF5X1hmZTBXLXVsTk5QbzBGbWNfeXpzdzJtUVJHOG1OU0oxdkEzRlphaw?oc=5",
-   "source": "Punch Newspapers",
-   "published": "2026-11-25T17:18+00:00",
-   "added": "2026-11-30T09:04+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports"
-   ],
-   "priority": "low",
-   "score": 5,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "port",
-    "ports"
-   ],
-   "summary": "FG begins N1.45tn ports upgrade, targets 20,000 jobs Punch Newspapers",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "e85cf8259836",
-   "title": "Black Sea port blockade could cost Ukraine $9.8 billion in 2027, study says",
-   "original_title": "Black Sea port blockade could cost Ukraine $9.8 billion in 2027, study says",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkctc1hfdGJ4c25GR2R1RG5iUW5sS19vZV9mNXg1cWp5cmhnQWprdDV4Wi0zNmRRTTdQd25BZG5zbExZZXJQRjNhZU9JY1V1UllMSXFPTklRSEVPeUU1eVVJckl1cGFFWkxCdGs3Y19mWFhTVWhraU9GanJob29LRV9fSW4yWTcyNHRyTnc3S2JyRFpNOVV2WDRQMHpYbkZhQnZEYw?oc=5",
-   "source": "The Kyiv Independent",
-   "published": "2026-11-25T17:07+00:00",
-   "added": "2026-11-26T21:58+00:00",
-   "lang": "en",
-   "category": "geopolitics",
-   "categories": [
-    "geopolitics",
-    "ports"
-   ],
-   "priority": "low",
-   "score": 7,
-   "regions": [
-    "Ukraine & Black Sea"
-   ],
-   "tags": [
-    "black sea",
-    "port",
-    "ukraine"
-   ],
-   "summary": "Black Sea port blockade could cost Ukraine $9.8 billion in 2027, study says The Kyiv Independent",
-   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "5fb851b469b1",
-   "title": "Mindanao Container Terminal ramps up capacity with berth expansion, new cranes",
-   "original_title": "Mindanao Container Terminal ramps up capacity with berth expansion, new cranes",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTQ0UXRsQzZVQnN1b1NSc3hGRlZuZWl0c3Qxb1ZCQkRUVGc2dEsyQjR4WW9uY2NkcVFqLS1reEVHcFpMZmpkLXM4aXNHaHN0RmwyU0NoMDdieDlZcm1FQ0Z6MHZyblJ3YV8xanFKTFRNWE5laEJJdFNKekxjNHd2TGFJVDAxb0toVDBSNHJfMHNtLXNCVDVZeWZwWjJiMEl2Mm12T3hn?oc=5",
-   "source": "American Journal of Transportation",
-   "published": "2026-11-25T16:48+00:00",
-   "added": "2026-11-26T12:46+00:00",
-   "lang": "en",
-   "category": "equipment",
-   "categories": [
-    "ports",
-    "equipment"
-   ],
-   "priority": "medium",
-   "score": 14,
-   "regions": [
-    "North America"
-   ],
-   "tags": [
-    "berth",
-    "container terminal",
-    "crane",
-    "cranes",
-    "terminal"
-   ],
-   "summary": "Mindanao Container Terminal ramps up capacity with berth expansion, new cranes American Journal of Transportation",
-   "why": "New handling, rail or terminal technology relevant to capex planning and terminal productivity.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "7271edba9802",
-   "title": "European Wheat Futures Slip Amidst New Tariff News",
-   "original_title": "European Wheat Futures Slip Amidst New Tariff News",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTTU5R011ZWtDa2FlNnpvNXZFNXprTFJncXN3cENTbk9VcVctbDZfRW51ZVN6Sllqak4wV1Q1TGhON082b2RUWnNsUHhaTGIwMmdOR0cyQ2c0dzkxdE5Kd3d2OGt1SW5OVEZZVWxYVnRCZGpNMUFFS0ZTcEotSlFyZkoyY0VvaEZ1c3Jn?oc=5",
-   "source": "Maritime Logistics News",
-   "published": "2026-11-25T16:40+00:00",
-   "added": "2026-11-27T04:07+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities",
-    "regulation",
-    "shipping"
-   ],
-   "priority": "medium",
-   "score": 8,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "futures",
-    "logistics",
-    "tariff",
-    "wheat"
-   ],
-   "summary": "European Wheat Futures Slip Amidst New Tariff News Maritime Logistics News",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "ec3be995c49f",
-   "title": "Baltic Index Hits Two-Month High, Rates Rise Across Vessels",
-   "original_title": "Baltic Index Hits Two-Month High, Rates Rise Across Vessels",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2V1QXE3V3Q0emtUdE81ZFl3VGZ3ZGJoakI2cnJwaVRmaUY2eTFsajYtN0JrUVNpaGlBYWM1LWg3M3pPa0lqNnFmbXd4ckR1N29lam9xeVRJU1BQTXQ1cjR3cmtCN3lKS3FLTDA1WlBuTjd4dVVJS1F2Z19NRTlXY1Fhb9IBiAFBVV95cUxQZzk1LXg3cUlWTHY0NmxwSDd0WHhhTG9vQW1aeUpxdVY1eWtoeEtJa3RwcWNjUjNtSGVaU1BJOFV5MWFPQjkycGM1cDNWczN5VnE1ekVlcWtzWEJsMVdpQl9qWEdTdXI3NmxQc0t1VXJ4WmtodVZJUy0wNExDcktwT2ppUUhPN1Uw?oc=5",
-   "source": "Maritime Logistics News",
-   "published": "2026-11-25T16:40+00:00",
-   "added": "2026-11-30T09:04+00:00",
-   "lang": "en",
-   "category": "shipping",
-   "categories": [
-    "shipping"
-   ],
-   "priority": "low",
-   "score": 5,
-   "regions": [
-    "Baltic & Nordics"
-   ],
-   "tags": [
-    "baltic",
-    "logistics",
-    "vessel"
-   ],
-   "summary": "Baltic Index Hits Two-Month High, Rates Rise Across Vessels Maritime Logistics News",
-   "why": "Freight market or carrier development affecting vessel calls and rates.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "1d8ff3e11fb6",
-   "title": "Poland meets 76 of 77 EU RFF targets, but offshore wind ports fall short",
-   "original_title": "Poland meets 76 of 77 EU RFF targets, but offshore wind ports fall short",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZVdzUS1jM2w5bUZzM0h4eThTbm5hRlZqSGhCbU9nNDlDMnMzbjVIZE9rclJvdk11T1ZPNHZMS2NxNnQtTTkyX0doWFRqTS15UHVBeTFCMXdJSWpvZE9aVmVJak92eVhqS3NreFVaM21sRVRhbm5TQUtrVGFIa05COTVUUkJhcmREQVhHZWI3M3Vpd3hfWnBoUWR3YWdvQkd2anVUV2pmU3RCbERPNnBkOWJ6ZXZtWk0za2R3RXVqYVhiWWpRMk9lV2ZzaEh5dmZ4SEtzaA?oc=5",
-   "source": "INSIGHT EU MONITORING",
-   "published": "2026-11-25T16:07+00:00",
-   "added": "2026-11-30T22:27+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports"
-   ],
-   "priority": "low",
-   "score": 7,
-   "regions": [
-    "Poland",
-    "EU institutions"
-   ],
-   "tags": [
-    "eu ",
-    "poland",
-    "port",
-    "ports"
-   ],
-   "summary": "Poland meets 76 of 77 EU RFF targets, but offshore wind ports fall short INSIGHT EU MONITORING",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "5a96ec1f303c",
-   "title": "Polish rail operator KD taps PESA Bydgoszcz for hydrogen-capable trains",
-   "original_title": "Polish rail operator KD taps PESA Bydgoszcz for hydrogen-capable trains",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTGMyQ0xRNHloZ2hqMnRGdlBtcHE4VVRWTnVnVlo5RFVmSEE5WGh1eXJPZW1WZkhpakp4d3R5QktDazl6cDd0aTZJN2cwa3lKZTQzdGVOTG82YmdKa1k3QXEwMjdqUzMxVnhjQ2xmYTNLRDhXNWhyMXZtQlRzTi1TV1lHUkh0ZHVMdDlaZTM2QlA1RUpNaXJQVHVuby1NLTJtd09WTTNhalhrMmNqWjBQbU8wakIwa2Etb3VVbm5hTmw?oc=5",
-   "source": "Quantum Commodity Intelligence",
-   "published": "2026-11-25T16:05+00:00",
-   "added": "2026-11-26T21:58+00:00",
-   "lang": "en",
-   "category": "equipment",
-   "categories": [
-    "equipment",
-    "commodities"
-   ],
-   "priority": "medium",
-   "score": 8,
-   "regions": [
-    "Poland"
-   ],
-   "tags": [
-    "commodit",
-    "hydrogen",
-    "pesa",
-    "polish"
-   ],
-   "summary": "Polish rail operator KD taps PESA Bydgoszcz for hydrogen-capable trains Quantum Commodity Intelligence",
-   "why": "New handling, rail or terminal technology relevant to capex planning and terminal productivity.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "334b8527c8b5",
-   "title": "Asian steel gains ground in U.S. despite 50% tariffs",
-   "original_title": "Asian steel gains ground in U.S. despite 50% tariffs",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jN2R3Z2g2clVwZms2TklHX1IwbXZ0WnpMeTZyMWxCRTFfZ2V6ei1NblFkOE03QldGVnBaT0tkeDQ4Z25xTW9LbERINmpnMkVmZkNSV1NqRk41c0xmQmJWaHl0MERBY0xPRTFUVQ?oc=5",
-   "source": "Transport Topics",
-   "published": "2026-11-25T15:18+00:00",
-   "added": "2026-11-27T13:50+00:00",
-   "lang": "en",
-   "category": "regulation",
-   "categories": [
-    "regulation",
-    "commodities"
-   ],
-   "priority": "low",
-   "score": 6,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "steel",
-    "tariff"
-   ],
-   "summary": "Asian steel gains ground in U.S. despite 50% tariffs Transport Topics",
-   "why": "Rule change that may alter compliance costs or market access for Polish port and logistics operators.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "646e127ff173",
-   "title": "Port Rotterdam rozbudowuje nabrzeże Maasvlakte II. Przeładunki mają sięgnąć 1,4 mln TEU rocznie",
-   "original_title": "Port Rotterdam rozbudowuje nabrzeże Maasvlakte II. Przeładunki mają sięgnąć 1,4 mln TEU rocznie",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcFF2S1dDcEpNQ1RRY0dxX2pRSURZYlB3Y3gzZnhJVnhNc1lDcHRWVzN4bWNvd0dtdnc4azRranRHMFZlam41RUc1OE9LaUh5Y2dabFRXZHE5QjU5LXRpRll0NHlRdzJRUllJTEdxSjkyZUY2V0RUTThkdXBRTFRGcUV2YmVRS1VndC1oRnNZZUdvcHZEWjNpbW9kYmNiS3NVS2txMUU5OEZ5T3VpWnMycGY4eVRRR3U1ZlYtRVhtUDhDRndxTkVkaUg0TQ?oc=5",
-   "source": "GospodarkaMorska.pl",
-   "published": "2026-11-25T15:08+00:00",
-   "added": "2026-11-25T20:41+00:00",
-   "lang": "pl",
-   "category": "ports",
-   "categories": [
-    "ports",
-    "shipping"
-   ],
-   "priority": "medium",
-   "score": 10,
-   "regions": [
-    "Western Europe"
-   ],
-   "tags": [
-    "nabrzez",
-    "port",
-    "przeladun",
-    "teu"
-   ],
-   "summary": "Port Rotterdam rozbudowuje nabrzeże Maasvlakte II. Przeładunki mają sięgnąć 1,4 mln TEU rocznie GospodarkaMorska.pl",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "68158e916715",
-   "title": "Russia declines to rule out attacks on Ukrainian ships in foreign ports",
-   "original_title": "Russia declines to rule out attacks on Ukrainian ships in foreign ports",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRXg2dWt1aUt4TmlzUXBhY2dNQjlBREs1Z0VLZDlDY1lGSTB3WEJwS0t2WUJFV0E2MWZkU05IT0pXSmFHX0pPbVhnUkJuVklMcjdDczNSMW1rSG9ubEVuVjBsSHZRRktrRjVVVU12Ul9PdGpYUE1nLXJsR0w5REVZT1NpWDhQVk5VTUgtUUVuSEZrc0ZnMHk1V1Nua2ZQUVNIS3pOVE9oSWhNcllOWkVr?oc=5",
-   "source": "Yeni Safak English",
-   "published": "2026-11-25T14:53+00:00",
-   "added": "2026-11-26T03:11+00:00",
-   "lang": "en",
-   "category": "geopolitics",
-   "categories": [
-    "ports",
-    "geopolitics"
-   ],
-   "priority": "medium",
-   "score": 8,
-   "regions": [
-    "Ukraine & Black Sea",
-    "Russia & Belarus"
-   ],
-   "tags": [
-    "attack",
-    "port",
-    "ports",
-    "russia"
-   ],
-   "summary": "Russia declines to rule out attacks on Ukrainian ships in foreign ports Yeni Safak English",
-   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "5598fbd4becf",
-   "title": "Dry Bulk Shipping Rates Hit A Two-Month High",
-   "original_title": "Dry Bulk Shipping Rates Hit A Two-Month High",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GNG82UXNFazVOanEybDViOUxPa3JZQ0VIWHl3WngyVkZJX2pBZDZjc1lqQ3FkWFdsdXlQYlUxV1FzMmJBS2ZwUy1IZ0thckg4UjJ2bjdMMDJCTUNCb2tELVVvVDByRTNmR1QzcVA0bElGSmMxZVFqcEE0OWRfQQ?oc=5",
-   "source": "Finimize",
-   "published": "2026-11-25T14:41+00:00",
-   "added": "2026-11-30T09:04+00:00",
-   "lang": "en",
-   "category": "shipping",
-   "categories": [
-    "shipping"
-   ],
-   "priority": "low",
-   "score": 5,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "dry bulk",
-    "shipping"
-   ],
-   "summary": "Dry Bulk Shipping Rates Hit A Two-Month High Finimize",
-   "why": "Freight market or carrier development affecting vessel calls and rates.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "8c7fd48887af",
-   "title": "Lagos Ports Modernisation To Cut Cargo Clearance To 48 Hours, Reclaim Hub Status – FG",
-   "original_title": "Lagos Ports Modernisation To Cut Cargo Clearance To 48 Hours, Reclaim Hub Status – FG",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS3k5WmJ2LTY0eHpVS3ZPOGZjdXVBNlFfVmZDWVk0Z3Z0VVk3T3ZONjhGZURqNnphbjc3TEZ6Y3duLVBhTGJHcFQyR3NUUnNxYUpMZkFjSG9udUlHZENQTlMtQXFteVJjUEM3YjBwR1lKb0NkX3Z2SjJxZWZuM1Q2ZmFITjdkc2l0S1JPR2NxRndWVDVBbnFacld3dE9UNGpVSFdPTnd4T2Q?oc=5",
-   "source": "LEADERSHIP Newspapers",
-   "published": "2026-11-25T14:27+00:00",
-   "added": "2026-11-30T09:04+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports"
-   ],
-   "priority": "low",
-   "score": 5,
-   "regions": [
-    "Africa"
-   ],
-   "tags": [
-    "port",
-    "ports"
-   ],
-   "summary": "Lagos Ports Modernisation To Cut Cargo Clearance To 48 Hours, Reclaim Hub Status – FG LEADERSHIP Newspapers",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "d763ac999d78",
-   "title": "FG flags off ₦1.45 trillion Lagos Ports modernisation, targets 20,000 jobs, 48-hour cargo clearance",
-   "original_title": "FG flags off ₦1.45 trillion Lagos Ports modernisation, targets 20,000 jobs, 48-hour cargo clearance",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ0djVXhfd1hIeEJjeXVFSXBIQm0wZS1TYTVsNTZGcVM5bDY5TFI3RlN4a1hRVi1BQ3hIOHdveXFSNjJ4Z3gxc0FMMzd3Um1XZkRvU3V1SE5DOWdXWmIwMTRJQm81WWJrMGdSUUNGeUU5aDFGaEtnemVlTjRsUnZ4Nzl1MzBlcVB6bGZpS2ZwdUQ5cFB2YzA1R1VCNW54LW1zOUtENkwxMy1UZEQ3RE5XVE9iQ2tBVmNGekVoQ2RKbFVRN2Z5bnVQXzI0b2tHTXQ2SFpTTENzYmpiUQ?oc=5",
-   "source": "OnePage Africa",
-   "published": "2026-11-25T14:21+00:00",
-   "added": "2026-11-30T09:04+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports"
-   ],
-   "priority": "low",
-   "score": 5,
-   "regions": [
-    "Africa"
-   ],
-   "tags": [
-    "port",
-    "ports"
-   ],
-   "summary": "FG flags off ₦1.45 trillion Lagos Ports modernisation, targets 20,000 jobs, 48-hour cargo clearance OnePage Africa",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "6ea70a343e24",
-   "title": "San Pedro Bay's cranes are electric, its yard tractors 5%, five years from the 2030 goal",
-   "original_title": "San Pedro Bay's cranes are electric, its yard tractors 5%, five years from the 2030 goal",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDFyYlBCcXJzX08wQ3hUYkJTNVJySEk5UXVNSjF3eURtZ0lZaEVZbE82ekpSOEtRNWFyZW1CbzVVVGhyWGlvd1A5M0NlSXFsX0RIcHVaQjExdzNVWm0yZkd4c3ptTVRSNmEtQXI0aDRReEdtVnpuSXM5QXpGcXc5bjl4UnJabEFtSDFFN0l1S2VSS1g1MjB6NFc3Y0NNVUMxUldOVzRR?oc=5",
-   "source": "Container Management",
-   "published": "2026-11-25T14:04+00:00",
-   "added": "2026-11-26T12:46+00:00",
-   "lang": "en",
-   "category": "equipment",
-   "categories": [
-    "equipment"
-   ],
-   "priority": "low",
-   "score": 7,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "crane",
-    "cranes"
-   ],
-   "summary": "San Pedro Bay's cranes are electric, its yard tractors 5%, five years from the 2030 goal Container Management",
-   "why": "New handling, rail or terminal technology relevant to capex planning and terminal productivity.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "a9d8a7707416",
-   "title": "B100 Bunker Samples Surge in German Ports as GHG Quota Loophole Drives Demand - News and Statistics",
-   "original_title": "B100 Bunker Samples Surge in German Ports as GHG Quota Loophole Drives Demand - News and Statistics",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQmZUZHdDNklxU290QmN2QTV0SWxSVFpnQ1ZZS05hTXlKQ016VDlqNUdVWlRhUFl4dDJpN29aZjktcDlhZ0J6XzNpOHYtUTNuaXJZYmxYejBnRjY3N3R4a2YtaDBVUmNHcmlSYVFaS3pCMTJvbmNneVptVWw5RWE2VEVhcV9HXzFrRDl0cTNR?oc=5",
-   "source": "IndexBox",
-   "published": "2026-11-25T13:11+00:00",
-   "added": "2026-11-28T13:01+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports",
-    "regulation",
-    "commodities"
-   ],
-   "priority": "medium",
-   "score": 9,
-   "regions": [
-    "Western Europe"
-   ],
-   "tags": [
-    "bunker",
-    "port",
-    "ports",
-    "quota"
-   ],
-   "summary": "B100 Bunker Samples Surge in German Ports as GHG Quota Loophole Drives Demand - News and Statistics IndexBox",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "bbe3f2ce57d5",
-   "title": "ICTSI adds cranes as Mindanao terminal expansion advances",
-   "original_title": "ICTSI adds cranes as Mindanao terminal expansion advances",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdDBySWF0ZVZfRlRkY1lmRTZkUlg5OGhtU3hjM0lyZjE4ZmpJdFdDeGZPSWxXcjVqcTEwWllZdWQyT19yeWhXV3pGVlloVVM2R2RDNEtlMWtwcl9TSnp3VDhVYTBBcjB3QVhYeFhhYnBoX1h4aW8xT1E1eUlKRnpiTGFlYzI0eFhkZHVtZjhGNUhJOFJNTEVmMGNXZ1ZDYUFjZElSRFcyLTdoYTAxSEFsMg?oc=5",
-   "source": "BusinessWorld Online",
-   "published": "2026-11-25T13:04+00:00",
-   "added": "2026-11-26T12:46+00:00",
-   "lang": "en",
-   "category": "equipment",
-   "categories": [
-    "equipment",
-    "ports"
-   ],
-   "priority": "medium",
-   "score": 9,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "crane",
-    "cranes",
-    "terminal"
-   ],
-   "summary": "ICTSI adds cranes as Mindanao terminal expansion advances BusinessWorld Online",
-   "why": "New handling, rail or terminal technology relevant to capex planning and terminal productivity.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "b2af42762c22",
-   "title": "Conflicting accounts emerge after attacks target Saudi ports",
-   "original_title": "Conflicting accounts emerge after attacks target Saudi ports",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjUyUmM2R1FSa05VOU9YWE85ODM5WEhCVGhrMzFQSmxHTTUyTEduTXItZjNjWnVQdnVHZnBEdVV0QW1OdUpfN3dPanU0Y1pfeFhFYTlaMUQ3aEVNWkhkS1AxVm55R1BzT0E5QWFzYTlKdExFanFIZF9HVWR5TTl3TDBJR2U?oc=5",
-   "source": "Kuehne+Nagel",
-   "published": "2026-11-25T12:54+00:00",
-   "added": "2026-11-29T01:52+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports",
-    "geopolitics"
-   ],
-   "priority": "low",
-   "score": 7,
-   "regions": [
-    "Middle East"
-   ],
-   "tags": [
-    "attack",
-    "port",
-    "ports"
-   ],
-   "summary": "Conflicting accounts emerge after attacks target Saudi ports Kuehne+Nagel",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "0fd72a4180eb",
-   "title": "EUROMETAL Steel Trade Day 2026: Steel industry questions timing of EU ferrous scrap export curbs",
-   "original_title": "EUROMETAL Steel Trade Day 2026: Steel industry questions timing of EU ferrous scrap export curbs",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONU1qYWpralpyNi13N2Q5Vks0ZEpUNmtYSEU5RTRYZXduOWNGa0VwMXoyODVjY1ZFTVpmYVBIckR6V3ItenBack4wRWUtN21rUFhaV0ZGVkhlTU9fRTdqLUtDdW9yYVR0V21xRUJmOE1tV0ZWWi14a0JaZjJZcm5MQ2dDQW1SWlNNRVoxbl8yaFhmelVueXkyNEhjSWowNEFwWVJVYWdzdmtKOWNRVXc5OHA3RHl0WE9BZVE?oc=5",
-   "source": "EUROMETAL",
-   "published": "2026-11-25T12:50+00:00",
-   "added": "2026-11-27T04:07+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities"
-   ],
-   "priority": "low",
-   "score": 7,
-   "regions": [
-    "EU institutions"
-   ],
-   "tags": [
-    "eu ",
-    "scrap",
-    "steel"
-   ],
-   "summary": "EUROMETAL Steel Trade Day 2026: Steel industry questions timing of EU ferrous scrap export curbs EUROMETAL",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "b59c822d8e1f",
-   "title": "APM Terminals plans 1.4m teu expansion at Rotterdam’s Maasvlakte II",
-   "original_title": "APM Terminals plans 1.4m teu expansion at Rotterdam’s Maasvlakte II",
-   "url": "https://theloadstar.com/apm-terminals-plans-1-4m-teu-expansion-at-rotterdams-maasvlakte-ii/",
-   "source": "The Loadstar",
-   "published": "2026-11-25T12:43+00:00",
-   "added": "2026-11-26T03:11+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports",
-    "shipping"
-   ],
-   "priority": "medium",
-   "score": 8,
-   "regions": [
-    "Western Europe"
-   ],
-   "tags": [
-    "port",
-    "quay",
-    "terminal",
-    "teu"
-   ],
-   "summary": "APM Terminals and the port of Rotterdam have unveiled plans to add a further 1.4m teu of capacity to the operator’s flagship Maasvlakte II facility in the Dutch hub. With the terminal’s first phase of expansion recently completed, the new second phase will see a further 711 metres of quay built and 25ha of terminal yard space added. “This expansion marks the next step in the long-term development of our terminal,” said Harold Kunst, managing director, APM Terminals, Maasvlakte II. “The further development of APM Terminals Maasvlakte II marks an important step in our shared ambition to prepare the Port of Rotterdam for the future,” Boudewijn Siemons, chief executive of the Port of Rotterdam Authority, said. In October the first of Gemini’s four North Europe-North America transatlantic services, the AL1, moved from the nearby Hutchison Delta facility to APMT, and the second phase of expansion will clearly allow the Gemini partners to consolidate more of their calls there. The development will likely take Rotterdam’s overall capacity near 25m teu per year. According to Xeneta’s eeSea platform, other terminal improvements in Rotterdam will take combined capacity up to 23.3m teu a year by 2030, before the additional AMPT capacity is factored in.",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "138bc5d5f3c8",
-   "title": "Maersk warns of UK logistics bottlenecks as port congestion persists globally",
-   "original_title": "Maersk warns of UK logistics bottlenecks as port congestion persists globally",
-   "url": "https://theloadstar.com/maersk-warns-of-uk-logistics-bottlenecks-as-port-congestion-persists-globally/",
-   "source": "The Loadstar",
-   "published": "2026-11-25T12:41+00:00",
-   "added": "2026-11-25T20:41+00:00",
-   "lang": "en",
-   "category": "supplychain",
-   "categories": [
-    "supplychain",
-    "shipping",
-    "ports"
-   ],
-   "priority": "medium",
-   "score": 15,
-   "regions": [
-    "Western Europe"
-   ],
-   "tags": [
-    "bottleneck",
-    "carrier",
-    "congestion",
-    "disruption",
-    "logistics",
-    "port",
-    "port congestion",
-    "vessel"
-   ],
-   "summary": "Maersk has warned customers of continued disruption across its UK and Ireland logistics network, as high import volumes and a combination of port and inland transport bottlenecks hamper efforts to clear cargo backlogs. In a customer advisory yesterday, the Danish carrier said sustained high import volumes, vessel schedule delays, adverse weather and recent rail disruptions had put pressure on both port and landside operations across its UK and Ireland network. “While services are recovering, existing backlogs and high inland storage use mean it will take time for normal network fluidity to return,” it said. According to Kuehne+Nagel’s latest weekly port operational update, London Gateway was recording average vessel waiting times of two days, despite dry and reefer yard occupancy having eased to 75% and 58%, respectively. Meanwhile, at Southampton, vessel waiting times averaged 1.5 days and berth windows were moving closer to pro forma schedules, although the port remained reluctant to accommodate ad hoc calls amid wider UK congestion. At Bremerhaven, where yard occupancy stood at 89%, the diversion of some 1,000 boxes originally destined for Wilhelmshaven was adding to capacity pressure. Yard utilisation at terminals in Port Klang and Vietnam’s Cai Mep also remained above 90%, while renewed carrier demand was putting pressure on operations at Singapore.",
-   "why": "Shift in trade routes, sourcing or logistics demand that can change cargo volumes through Polish ports and corridors.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "ccee952c4762",
-   "title": "Shenzhen Energy makes $44m dry bulk newbuild move",
-   "original_title": "Shenzhen Energy makes $44m dry bulk newbuild move",
-   "url": "https://splash247.com/shenzhen-energy-makes-44m-dry-bulk-newbuild-move/",
-   "source": "Splash247",
-   "published": "2026-11-25T12:40+00:00",
-   "added": "2026-11-25T20:41+00:00",
-   "lang": "en",
-   "category": "shipping",
-   "categories": [
-    "shipping",
-    "geopolitics"
-   ],
-   "priority": "medium",
-   "score": 9,
-   "regions": [
-    "Asia"
-   ],
-   "tags": [
-    "chinese",
-    "dry bulk",
-    "fleet",
-    "shipping",
-    "vessel"
-   ],
-   "summary": "Chinese power group Shenzhen Energy is moving ahead with the renewal of its dry bulk fleet, selecting CSSC Huangpu Wenchong Shipbuilding to build an 82,000 dwt kamsarmax in a deal worth RMB296m ($44.4m). The Shenzhen-listed company’s shipping arm, Shenzhen Energy Transportation, has named the Guangzhou-based yard as the winning bidder for the vessel, which will replace its ageing 1997-built, 69,000 dwt panamax Jia Chang (pictured). The award follows an investment decision in June, when Shenzhen Energy approved a budget of RMB309.68m ($46.5m) for the newbuilding as part of efforts to modernise its coal transportation fleet. The vessel will be designed to run on conventional marine fuels, with provision for a future conversion to methanol propulsion. According to the group’s earlier stock exchange disclosure, the project will be financed through RMB64m in internal funds, with the remainder covered by external financing. Shenzhen Energy Transportation operates six panamax bulk carriers totalling around 450,000 dwt, transporting coal to the group’s power plants while also serving the international dry bulk market. Its trading activities cover routes linking China with Australia, the Americas, Africa and Southeast Asia.",
-   "why": "Freight market or carrier development affecting vessel calls and rates.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "25814cffd34b",
-   "title": "Operators gain representation as EU Commission approves European Rail Platform",
-   "original_title": "Operators gain representation as EU Commission approves European Rail Platform",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVFlFME9ZR1cxTzI5NlVNdDNLQ0tFUG1XOUFqN2dKbzNFNjBlVTc0XzNNM0pRNy1pdkZ2ZEJOZFZmNEptQUV6OXJzNXpZQmUzbWJVS0RYaXRUQ1VzRVcwUUFrWFhoc0Y1WEI1SElCSF8ybTNZLTJ2b19BeVhPTHdmenpLZVR3a3Q3YmtsVE1jY2VDdXBXU1NPZnQ1RXhvVlZrTTdKQWdSaVhCOFZMOFpyQU1TYUV0emE5RHl1Mmt3c1o5V09O?oc=5",
-   "source": "Railway Gazette International",
-   "published": "2026-11-25T12:39+00:00",
-   "added": "2026-11-30T00:41+00:00",
-   "lang": "en",
-   "category": "rail",
-   "categories": [
-    "rail"
-   ],
-   "priority": "low",
-   "score": 4,
-   "regions": [
-    "EU institutions"
-   ],
-   "tags": [
-    "eu ",
-    "railway"
-   ],
-   "summary": "Operators gain representation as EU Commission approves European Rail Platform Railway Gazette International",
-   "why": "Hinterland rail, inland waterway or intermodal development affecting port connectivity.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "80fc8ecc2109",
-   "title": "US harvest wraps up, but war and trade risks remain",
-   "original_title": "US harvest wraps up, but war and trade risks remain",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS0lUZ2RGZmJwVm5jaWRjZ1pncDg1UjBhUkdkeG5YVzViZkhkbE1lRW1IdVhNclJWemRfSFl3V3JOZGs2cnBoU1NncEU3eXR2bFFMVDdBTlRLWkxJN2JoWllpZ3h0bVdoT1lUeDYtRHdhU0RsMHZPUWhpTjFTZDlwTG9heDFQdGZzb0x3RnNGSlU3cmdYZVpRdQ?oc=5",
-   "source": "World Grain",
-   "published": "2026-11-25T12:36+00:00",
-   "added": "2026-11-27T13:50+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities",
-    "geopolitics"
-   ],
-   "priority": "low",
-   "score": 6,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "grain",
-    "war"
-   ],
-   "summary": "US harvest wraps up, but war and trade risks remain World Grain",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
   }
  ]
 }
