@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:13+00:00",
+ "generated_at": "2027-01-01T00:48+00:00",
  "categories": {
   "ports": "Ports & Terminals",
   "shipping": "Shipping & Freight",
@@ -13,6 +13,66 @@
   "company": "Company Watch"
  },
  "items": [
+  {
+   "id": "62d53ef7a514",
+   "title": "Polska kolej: 436 mln pasażerów w 11 miesięcy 2026 r.",
+   "original_title": "Polska kolej: 436 mln pasażerów w 11 miesięcy 2026 r.",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0MUplTi1iQ1huci0zMUpuRHVzS01NRDJzV0kzbG0xWDg1Q2N5NnRtd1dKbnMyS3VPRmtIUkgxMWJSbTBuN2U3WWVGRjVaRFVLNFVtTTd6NFB2MktYTEtBNXZKTU1wbTJsNnBKcjR4aWlZOWhMdnV3OHlB?oc=5",
+   "source": "Magazyn MANAGER+",
+   "published": "2027-01-01T00:10+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "pl",
+   "category": "rail",
+   "categories": [
+    "rail",
+    "supplychain"
+   ],
+   "priority": "low",
+   "score": 7,
+   "regions": [
+    "Poland"
+   ],
+   "tags": [
+    "kolej",
+    "magazyn",
+    "polska"
+   ],
+   "summary": "Polska kolej: 436 mln pasażerów w 11 miesięcy 2026 r. Magazyn MANAGER+",
+   "why": "Hinterland rail, inland waterway or intermodal development affecting port connectivity.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "054f544ec8f5",
+   "title": "All eyes turn to Russian LNG fleet with hours to go before EU ban",
+   "original_title": "All eyes turn to Russian LNG fleet with hours to go before EU ban",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWVEyTU0zSnEwYTFkb1JOalQwSEFNeGIxQ1ZhZkJVdm1aLXR6TjBtd1RXYmZaUktCTlJGWVA3TU8tVHdTMGc5Yl9mMUNRVTR2V2d5bi1wNnNoOHBKeVhrY3JCaUg1VUtDZlR3cF9JOFpVVk1MQjlMa3NOcnVrXzltSWtPQTJwT0VWQm9tQVNRZ3N1V1UyTzZFNFdiRTE5VElSbGtGejF1d19nZG0tZDgzZ0RB?oc=5",
+   "source": "TradeWinds News",
+   "published": "2026-12-31T23:14+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "commodities",
+    "shipping"
+   ],
+   "priority": "medium",
+   "score": 9,
+   "regions": [
+    "Russia & Belarus",
+    "EU institutions"
+   ],
+   "tags": [
+    "eu ",
+    "fleet",
+    "lng",
+    "russia",
+    "russian"
+   ],
+   "summary": "All eyes turn to Russian LNG fleet with hours to go before EU ban TradeWinds News",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
+   "summary_method": "feed"
+  },
   {
    "id": "a05d6541e449",
    "title": "Czechia, Slovakia Send Ukraine 9 Electric Locomotives as Russia Targets Its Railways",
@@ -43,6 +103,34 @@
    ],
    "summary": "Czechia, Slovakia Send Ukraine 9 Electric Locomotives as Russia Targets Its Railways Kyiv Post",
    "why": "Hinterland rail, inland waterway or intermodal development affecting port connectivity.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "f40b96f79426",
+   "title": "Turkey Presses US to Lift Sanctions After Shipping Out Its S-400s",
+   "original_title": "Turkey Presses US to Lift Sanctions After Shipping Out Its S-400s",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1AxUTNReDFhY1ZYLUFUMVpsaWZTY3ZhUnNJQzNXX1FXX3JPeEM4WDhDMkhCdWpvX2FDa1BRbTlfb2tBVlNSYmt4ckdmVjVzeTNkbWozMU9WNjg4ei03eEU3YkkxR1ZOZnllMWdPemFaZzlaUWs4d18wQnY2amg2LXJaTkVrUkE3NnhMV3NZb0FQdzRKN3FaUjhOTkRlTVVGT2wyay1Qdw?oc=5",
+   "source": "The Defense Post",
+   "published": "2026-12-31T17:35+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "shipping"
+   ],
+   "priority": "medium",
+   "score": 8,
+   "regions": [
+    "Ukraine & Black Sea"
+   ],
+   "tags": [
+    "defense",
+    "sanction",
+    "shipping"
+   ],
+   "summary": "Turkey Presses US to Lift Sanctions After Shipping Out Its S-400s The Defense Post",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
    "summary_method": "feed"
   },
   {
@@ -100,6 +188,34 @@
    "summary_method": "feed"
   },
   {
+   "id": "40755d4add54",
+   "title": "Aselsan Delivers New Batch of Steel Dome Air Defense Systems to Turkish Military",
+   "original_title": "Aselsan Delivers New Batch of Steel Dome Air Defense Systems to Turkish Military",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IU3ppSmtfODhsUWFBMXhDUFBobldjZEFsbHNpcm9wR0FEQnBLMEdkek1EZTktNlNjbTJrbDFaSUwzZXJwWGJoUEtXdXJRdWQ4eUtwekNaUUhDRTFJUEhaY2V5bnIySnhDeEltNlNrY3FjbjBV?oc=5",
+   "source": "The Defense Post",
+   "published": "2026-12-31T15:01+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "commodities"
+   ],
+   "priority": "medium",
+   "score": 8,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "defense",
+    "military",
+    "steel"
+   ],
+   "summary": "Aselsan Delivers New Batch of Steel Dome Air Defense Systems to Turkish Military The Defense Post",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
+   "summary_method": "feed"
+  },
+  {
    "id": "5e921208d72e",
    "title": "The Middle Corridor to Further Strengthen Sino-Kazakh Relations - The Diplomat – Asia-Pacific Current Affairs Magazine",
    "original_title": "The Middle Corridor to Further Strengthen Sino-Kazakh Relations - The Diplomat – Asia-Pacific Current Affairs Magazine",
@@ -122,6 +238,66 @@
    ],
    "summary": "The Middle Corridor to Further Strengthen Sino-Kazakh Relations The Diplomat – Asia-Pacific Current Affairs Magazine",
    "why": "Shift in trade routes, sourcing or logistics demand that can change cargo volumes through Polish ports and corridors.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "94ee8283f717",
+   "title": "Russian Arctic LNG Tanker Heads to Morocco for Potential Ship-to-Ship Transfer Ahead of EU Import Ban",
+   "original_title": "Russian Arctic LNG Tanker Heads to Morocco for Potential Ship-to-Ship Transfer Ahead of EU Import Ban",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQN1JJQUNGamhTSVQxLUVCWTI0NE5uV29CM0ZPVnF1V3RSQUxYekNHc3JJTnplaTVTMEZkZF9yeVhNbGZ6bFFlc2pRQndXeG1NaDI0YjRLMU8wSlRrLVpkV1JlVEtQYW9udkVZdlJITEdMekZpWjNUNmpNNFZ1Qi1QN2l4X090MVp5WGdVd0s5SFdZVmM4NzhjWEVCcEVUb19CWWltUGg4QlJoWFlMTnVoQy03cW5qZlVHZlVvdFZMSU1ZTnA2d0JGVXd0OHZNMGh6REh4NzAyUVFtTDlxYXpPeWpsZw?oc=5",
+   "source": "Business Upturn",
+   "published": "2026-12-31T14:42+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "commodities"
+   ],
+   "priority": "medium",
+   "score": 8,
+   "regions": [
+    "Russia & Belarus",
+    "EU institutions",
+    "Africa"
+   ],
+   "tags": [
+    "eu ",
+    "lng",
+    "russia",
+    "russian"
+   ],
+   "summary": "Russian Arctic LNG Tanker Heads to Morocco for Potential Ship-to-Ship Transfer Ahead of EU Import Ban Business Upturn",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "d5049e1aa281",
+   "title": "WATCH: Contractor uses electric Liebherr crane for dredging California port",
+   "original_title": "WATCH: Contractor uses electric Liebherr crane for dredging California port",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMU1SbjBfUkplLXBLb21DQWhoeW1ZS0JFcjZzTlFWZWdQa3h5d3ZaZ0h6OWpSLUhYNXVYZG9KRDg0N1dmVUZBWDR6YmJOQ1ZCMWhhTEhWRlNqU2UyTGFNV1ZWcnZ2OUpsRVdWOWRoMmk5YmpvU2dhRGxVOTQ5S1VwV0xVRFV3NzY3VVQzT0VyWTlyQnYyLURBdnNwV3cyR0I3UDZwam5GVC0xOFRyamhLRUZWdFg1a2xlVFVXSzJnTVpkNWs?oc=5",
+   "source": "Crane & Transport Briefing",
+   "published": "2026-12-31T14:31+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "equipment",
+   "categories": [
+    "equipment",
+    "ports"
+   ],
+   "priority": "medium",
+   "score": 11,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "crane",
+    "dredging",
+    "liebherr",
+    "port"
+   ],
+   "summary": "WATCH: Contractor uses electric Liebherr crane for dredging California port Crane & Transport Briefing",
+   "why": "New handling, rail or terminal technology relevant to capex planning and terminal productivity.",
    "summary_method": "feed"
   },
   {
@@ -262,6 +438,83 @@
    "summary": "FILE PHOTO: A liquified natural gas(LNG) storage tank and workers are reflected in a puddle at PetroChina's receiving terminal at Rudong port in Nantong, Jiangsu province, China September 4, 2018. Picture taken September 4, 2018. REUTERS/Stringer ATTENTION EDITORS - THIS IMAGE WAS PROVIDED BY A THIRD PARTY. CHINA OUT./File Photo Dec 31, 2026 (Bloomberg) –Chinese liquefied natural gas imports are poised to fall to the lowest in eight years, after elevated prices triggered by the US-Iran war curbed demand from one of the world’s biggest buyers. The pullback could see China relinquish its position as the world’s biggest LNG buyer for the first time since 2023. Re-exports of LNG also reached an all-time high in 2026, as Chinese buyers capitalized on the surge in prices by redirecting cargoes overseas to capture higher margins. China’s imports should recover somewhat next year to about 67 million tons, as energy demand rises, import and storage facilities expand, and new long-term contracts kick-in, said Yep. The country’s appetite for the fuel will remain crucial to balancing the market in the next few years as more supply comes online at lower prices, he said. Russian LNG carriers are racing to deliver the final cargoes from the Arctic Yamal LNG project to European terminals before a European Union import ban takes effect January 1.",
    "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
    "summary_method": "extract"
+  },
+  {
+   "id": "51a4846bea4d",
+   "title": "Newag kupił od PKP CARGO tereny w sąsiedztwie swojej fabryki",
+   "original_title": "Newag kupił od PKP CARGO tereny w sąsiedztwie swojej fabryki",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeTJxbzRfMzVTcVh5a3BxUlZ6RndDUldseU1WUDgyWG54ZjNrWUFpeGRCY2d0RndLLTFFenFwZ2RxN1d4d3BzOFdZcm9zSzZfZXNnVThRLUowLWZQQlA1UWRXaThNME1CWFdWYmJVSTZ6NVZXYVNoc2xSUVlmWEZXT2o5S2pVU0lXQmhtLUc1OWE?oc=5",
+   "source": "Kolejowy Portal",
+   "published": "2026-12-31T12:35+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "pl",
+   "category": "rail",
+   "categories": [
+    "rail",
+    "equipment"
+   ],
+   "priority": "low",
+   "score": 7,
+   "regions": [
+    "Poland"
+   ],
+   "tags": [
+    "newag",
+    "pkp cargo"
+   ],
+   "summary": "Newag kupił od PKP CARGO tereny w sąsiedztwie swojej fabryki Kolejowy Portal",
+   "why": "Hinterland rail, inland waterway or intermodal development affecting port connectivity.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "a86410c40ba5",
+   "title": "Fermaca Global plans $3.7bn mega-investment in Mexico for dark fibre, fertiliser",
+   "original_title": "Fermaca Global plans $3.7bn mega-investment in Mexico for dark fibre, fertiliser",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYTZpQktjckQ4d1JVUGo0Q3pqVjhkTFFvVmozRGpvOEJFdFpweWJnblR0Z3h3dTZnQzlCZ25LYkRKbUhzNm1lQUNIRXRQbGJGUE1zazZzM1BmU25Sb0NNMDc0cHFQR1BMOHpZNld3bTVES095T0hJV1FoYVJGSGZRMHdhWXNPWGJuYWhETmczVml2WUc4YWliZDlyQWZTRFlOREdzOEhWRjZTcXRDV1JKU3U1ajk?oc=5",
+   "source": "IntelliNews",
+   "published": "2026-12-31T12:13+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities"
+   ],
+   "priority": "low",
+   "score": 4,
+   "regions": [
+    "North America"
+   ],
+   "tags": [
+    "fertiliser"
+   ],
+   "summary": "Fermaca Global plans $3.7bn mega-investment in Mexico for dark fibre, fertiliser IntelliNews",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "54c725f3c11f",
+   "title": "France loses nearly half its maize crop as drought and heat hit farm incomes",
+   "original_title": "France loses nearly half its maize crop as drought and heat hit farm incomes",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWWR3V3NOd2VWNVFfcDBGTkdVR3pBVE4zZElTNThFTS0wOEI1UDJXN0dBc0lfdzBpajVwbElBUFlaUmhtYnBaMGVvNmZtTmlTVElaT3pXM0hHYWc3R3FGVjRMbjA5YThVMGlIOUVCd2RLY2pEc3k0WUpjZ0JRSlUwT0Y4by1UeUpxaXc1aHV3eTVlZThvYkVhZFpXYTN3anA3VWR2d2VJbW8?oc=5",
+   "source": "IntelliNews",
+   "published": "2026-12-31T12:05+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities"
+   ],
+   "priority": "low",
+   "score": 4,
+   "regions": [
+    "Western Europe"
+   ],
+   "tags": [
+    "maize"
+   ],
+   "summary": "France loses nearly half its maize crop as drought and heat hit farm incomes IntelliNews",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "feed"
   },
   {
    "id": "9ef4e43c733e",
@@ -602,6 +855,31 @@
    "summary_method": "feed"
   },
   {
+   "id": "af0763940a63",
+   "title": "Kolejowe przewozy towarowe znów powyżej 20 mln ton",
+   "original_title": "Kolejowe przewozy towarowe znów powyżej 20 mln ton",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3hZbFpPTlNxTFo3UG1SMVJJX2ZEMzVZTjNqYTZ6aU1VRnpEXzM5YUt0ZWFJSGxONnlQS3lWM3lpbXcwQ1pGU3BWczV5Qjd1WHAtWDRQcE96ZV9kWTdDakxrTjVBR20xM2ZIOGYtaVFiaEJrVlI1anJrVjVlaWFOTVp5cw?oc=5",
+   "source": "Kolejowy Portal",
+   "published": "2026-12-31T09:17+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "pl",
+   "category": "rail",
+   "categories": [
+    "rail"
+   ],
+   "priority": "low",
+   "score": 4,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "przewozy towarowe"
+   ],
+   "summary": "Kolejowe przewozy towarowe znów powyżej 20 mln ton Kolejowy Portal",
+   "why": "Hinterland rail, inland waterway or intermodal development affecting port connectivity.",
+   "summary_method": "feed"
+  },
+  {
    "id": "b5d18c3e3480",
    "title": "Barley Prices Edge Higher in Ukraine, 31 Dec 2026",
    "original_title": "Barley Prices Edge Higher in Ukraine, 31 Dec 2026",
@@ -683,6 +961,31 @@
    "summary_method": "feed"
   },
   {
+   "id": "0917665f2b79",
+   "title": "2019 Liebherr LH50M For Sale in Summerville, SC",
+   "original_title": "2019 Liebherr LH50M For Sale in Summerville, SC",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaTFPWkI3aU1DTUswT3g4UExucXVLeWZwTVpyUmxla2NWUVp6X2QxSkZsTGx0UWpWVFhET2tudUpWX2FibHd6dWxvOGFmb1M0NVpZZzR6VUwtTlVTQUVadUs0YnpBc2xaWFA4LTZnRW9QNXVUSUUyX2pTcFZtQ25UcjZueldYREdLWEZvZU9wYWdiTWlDbTh6YVlFbw?oc=5",
+   "source": "Construction Equipment Guide",
+   "published": "2026-12-31T08:54+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "equipment",
+   "categories": [
+    "equipment"
+   ],
+   "priority": "low",
+   "score": 4,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "liebherr"
+   ],
+   "summary": "2019 Liebherr LH50M For Sale in Summerville, SC Construction Equipment Guide",
+   "why": "New handling, rail or terminal technology relevant to capex planning and terminal productivity.",
+   "summary_method": "feed"
+  },
+  {
    "id": "3dfd034be092",
    "title": "Poland plans to quadruple its Railway Fund, curb year-by-year funding",
    "original_title": "Poland plans to quadruple its Railway Fund, curb year-by-year funding",
@@ -733,6 +1036,31 @@
    ],
    "summary": "Inside JD.com's Automated Joybuy Warehouse in Germany Supply Chain Digital",
    "why": "Shift in trade routes, sourcing or logistics demand that can change cargo volumes through Polish ports and corridors.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "1ba6b181723e",
+   "title": "Irish farmers receive €71m aid to ease fuel and fertiliser costs",
+   "original_title": "Irish farmers receive €71m aid to ease fuel and fertiliser costs",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzM3ZEYwYzNGM3BUZC1TZkVyOTc2Rl9HN0J3VE9JcEQ2WmxSLVNsS0NScnlFMm50TUdUT1BZQkVXMlpocmJUVGc4WDJkX2FKSURSZFlXX1VaeEVpbzU2am1fRTB5TUF6RTRDUzhUVU9BNS1TU2NsYUxCTDNmb0JoUS1OSzlNSFRVRXV0NTlyMWxaT1BXZHU5U1ZCSQ?oc=5",
+   "source": "The Scottish Farmer",
+   "published": "2026-12-31T08:00+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities"
+   ],
+   "priority": "low",
+   "score": 4,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "fertiliser"
+   ],
+   "summary": "Irish farmers receive €71m aid to ease fuel and fertiliser costs The Scottish Farmer",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
    "summary_method": "feed"
   },
   {
@@ -839,6 +1167,61 @@
    ],
    "summary": "China Coal launches 149,500-tonne green ammonia complex in Inner Mongolia energynews.pro",
    "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "2b39c950bb15",
+   "title": "Durban Gateway Terminal orders 12 hybrid carriers as it targets faster cargo handling",
+   "original_title": "Durban Gateway Terminal orders 12 hybrid carriers as it targets faster cargo handling",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWHRqaWtTY1ZreEVXcUNkYlVmQVM2S2NfeHhhMGdEZEF0ZDlKdWtQbGtGTEFsZjRGaV9KZXFKSDF0eGpaNTJfRWplOHBDb1h1RlFfUUdSa2k2V3dpOFlfQzNvbHRJa25NRzNhek9uR2cyVTV6dVV0eFVxZVBtZ01CbDZZZkIxcDZHWTRWN1hSTS1yQ2F4dVhLRlI4ejZKbHNOMmtnenZsZ1dwb0h4aTh5dWwyVk1WQlRoNE5fOHNFbkJRODNUS0Zr?oc=5",
+   "source": "IOL",
+   "published": "2026-12-31T06:20+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "ports",
+   "categories": [
+    "ports",
+    "shipping"
+   ],
+   "priority": "low",
+   "score": 7,
+   "regions": [
+    "Africa"
+   ],
+   "tags": [
+    "cargo handling",
+    "carrier",
+    "terminal"
+   ],
+   "summary": "Durban Gateway Terminal orders 12 hybrid carriers as it targets faster cargo handling IOL",
+   "why": "Competitor or partner port development on the Baltic.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "a7af9cf01ea2",
+   "title": "Oman to double capacity of Ras Markaz Crude Oil Storage Terminal",
+   "original_title": "Oman to double capacity of Ras Markaz Crude Oil Storage Terminal",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOU5rMWJJNjd1SUh1SUYtNERoeVN3eFZfcHBuVkYzTFM2Z1hjbHE4ZkQydUxlWGtNLXdkLVpJaG9fMy0wX0VMeGJGbHY0VjhMSUFZT1puN2h5MFJjWUVjX1dZaGRDRnRvQ1BkWlQ4Tmhvb01rTWljd2ZBSE43YklNeHlfN3BoNXJpNmFPX3JGU3oyd3BHZ0k0RHBpZ1Z6RzU5WUdqdVhyYlBVRGdlVE1HRHBJak9fanZBblU4?oc=5",
+   "source": "Oil Review Middle East",
+   "published": "2026-12-31T05:47+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "ports",
+   "categories": [
+    "ports",
+    "commodities"
+   ],
+   "priority": "low",
+   "score": 5,
+   "regions": [
+    "Middle East"
+   ],
+   "tags": [
+    "crude",
+    "terminal"
+   ],
+   "summary": "Oman to double capacity of Ras Markaz Crude Oil Storage Terminal Oil Review Middle East",
+   "why": "Competitor or partner port development on the Baltic.",
    "summary_method": "feed"
   },
   {
@@ -1447,6 +1830,35 @@
    "summary_method": "feed"
   },
   {
+   "id": "ec7a19a0675a",
+   "title": "Saeima to consider imposing tougher 'blood grain' sanctions on Russia / Article",
+   "original_title": "Saeima to consider imposing tougher 'blood grain' sanctions on Russia / Article",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTWFjWW9nSXVuaGZRSzYwY2VCR2tRdmJ1MGpPN25kZFNWSXhxcFBTQVBVeFVrUFlXRU5Dbmh1elRVLU9heEp4UVpFRzJaX1B0RHVJcXluR0llN2ppRjZ2U20tbWFBUkhZcXozcHhjU2ZFYU1zTUNFTkY4SjRKNXF4b3pkYmppa0FhMVYzN3BDQ2dBTFZ3ZDhreUQzaVBPMXVCUHNpZEZ6MWNDaUk0TEM0SEgzUUk2SDdrbUNMczhYY1BUMTRTeWhNLVln?oc=5",
+   "source": "Latvian Public Media",
+   "published": "2026-12-30T21:01+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "commodities"
+   ],
+   "priority": "medium",
+   "score": 9,
+   "regions": [
+    "Baltic & Nordics",
+    "Russia & Belarus"
+   ],
+   "tags": [
+    "grain",
+    "russia",
+    "sanction"
+   ],
+   "summary": "Saeima to consider imposing tougher 'blood grain' sanctions on Russia / Article Latvian Public Media",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
+   "summary_method": "feed"
+  },
+  {
    "id": "d1373d15d048",
    "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
    "original_title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
@@ -1555,6 +1967,32 @@
    "summary_method": "extract"
   },
   {
+   "id": "e65b6a227134",
+   "title": "FMC Opens Probe into Truck Fees at Los Angeles, Long Beach Ports",
+   "original_title": "FMC Opens Probe into Truck Fees at Los Angeles, Long Beach Ports",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZUt4ZnhKVU9WLXhuU2JIbE8tZDNGckdLcjVZMjdNdGYycTFIUXFDMm4xSE96Y1ExOGh6YjlQMWk3QTlPTFFpVWVZck9IRXN5SlVNZDY5cEFJTlp0WjZEblQ3WFJ5Rnc4bUVUMl9UcjJwS1ZvMDVwQVpIQUNZOHl0Y1phbkQzVEQzeDFDNUVpd2VtZkZ0ZFVUXzRmbEZhN2tKRjRnSU55Rkp6cEhPVDRzaWFBYVVHX0RwVGp4QUZjVzdDdm9rY2lFVElaaTBLRFI4RWxzRWEzaVhTSngwTHBIcg?oc=5",
+   "source": "SupplyChainBrain",
+   "published": "2026-12-30T20:14+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "ports",
+   "categories": [
+    "ports"
+   ],
+   "priority": "low",
+   "score": 4,
+   "regions": [
+    "North America"
+   ],
+   "tags": [
+    "port",
+    "ports"
+   ],
+   "summary": "FMC Opens Probe into Truck Fees at Los Angeles, Long Beach Ports SupplyChainBrain",
+   "why": "Competitor or partner port development on the Baltic.",
+   "summary_method": "feed"
+  },
+  {
    "id": "a853e8f542a4",
    "title": "ENERGO: Russian coal exports hit fresh highs after EU shipping sanctions were softened",
    "original_title": "ENERGO: Russian coal exports hit fresh highs after EU shipping sanctions were softened",
@@ -1611,6 +2049,31 @@
    ],
    "summary": "How Paradip Port's captive berth deal with NLC India scores two wins at once The Week",
    "why": "Competitor or partner port development on the Baltic.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "3ddc1b7bf4de",
+   "title": "Food versus fuel: global rush to biofuels could drive fertiliser cost up",
+   "original_title": "Food versus fuel: global rush to biofuels could drive fertiliser cost up",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV1JlUGJBcFdmOTExRWhWdWFSd2xQR1ZHT2xnaVFzY3Q5eFhCX1BQN2Z5WkZlYzBlYUQxZGIwWnBTdVZNbHo0LVVSb3lGZWFuZVZuLTZMNGEtbXlHbm5jdGM0cm12dzg1ZnBnQkRmQnVwN193ZXlocUQxOVdNejZZS0dDVkd2ck1GWGRfc3hwQk04WW9xckYzMklST01nMW9Hb1NpWXpoWQ?oc=5",
+   "source": "Farm Online",
+   "published": "2026-12-30T18:07+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities"
+   ],
+   "priority": "low",
+   "score": 4,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "fertiliser"
+   ],
+   "summary": "Food versus fuel: global rush to biofuels could drive fertiliser cost up Farm Online",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
    "summary_method": "feed"
   },
   {
@@ -2171,6 +2634,33 @@
    "summary_method": "feed"
   },
   {
+   "id": "199a7bb46ffa",
+   "title": "Somaliland launches new direct shipping line between Berbera Port and the UAE",
+   "original_title": "Somaliland launches new direct shipping line between Berbera Port and the UAE",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlY0dWV4a1phNFhCYlEtb0h2WDBJYWlyeG5sd21zbDBNYkZrSXpHcGxZeXZ1NGhLRGFTNktXek9CbGJWUnhyTTMtM05vdTBrTnRmbTJjNDlfNTE2M2dGNV84TEdHNkVpYUhFS1A1RWV3QkJ3VFMxV01jVkk2SlA1VEt1TXNYa2VTM1NyZ0NUX1dwUmw1U0R6a0ZJa29PdEpfRmM0anpCdWJ4UU9yTk03U2pn?oc=5",
+   "source": "The Tanzania Times",
+   "published": "2026-12-30T11:04+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "ports",
+   "categories": [
+    "ports",
+    "shipping"
+   ],
+   "priority": "low",
+   "score": 5,
+   "regions": [
+    "Middle East"
+   ],
+   "tags": [
+    "port",
+    "shipping"
+   ],
+   "summary": "Somaliland launches new direct shipping line between Berbera Port and the UAE The Tanzania Times",
+   "why": "Competitor or partner port development on the Baltic.",
+   "summary_method": "feed"
+  },
+  {
    "id": "2657c73c7f5f",
    "title": "China export policy to steer global fertilizer trade in 2027",
    "original_title": "China export policy to steer global fertilizer trade in 2027",
@@ -2481,6 +2971,32 @@
    ],
    "summary": "Yusen Logistics global chiefs provide bridge to Ukraine reconstruction Business Weekly",
    "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "b7b31be7ee1d",
+   "title": "Green Ammonia Price December 2026: Epignosis Insights Tracker Shows Prices Up 5% Year on Year in Europe",
+   "original_title": "Green Ammonia Price December 2026: Epignosis Insights Tracker Shows Prices Up 5% Year on Year in Europe",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSXQ5TE9NQ2NRMmJYLWZCSjN5Zm51MG02RzZGc2p0djJucWk5WnBrUlNnWWxRVXk3N2pfMVNqa3prMVRyVWJYMFUzYzQ2Qy1nV0ExMkQwOEYtbWRUTU5YbDRfTGVQWmRIc2F6LXlHQlN1c0pHWklNNFNnWWVWd0lHSGpkVmtlcFBENWhOM2FjZjRtX1dZMXMyaGx1Nmc?oc=5",
+   "source": "openPR.com",
+   "published": "2026-12-30T10:45+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities"
+   ],
+   "priority": "low",
+   "score": 4,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "ammonia",
+    "prices"
+   ],
+   "summary": "Green Ammonia Price December 2026: Epignosis Insights Tracker Shows Prices Up 5% Year on Year in Europe openPR.com",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
    "summary_method": "feed"
   },
   {
@@ -3318,6 +3834,32 @@
    ],
    "summary": "‘Nail in the coffin’: Port operators hit grain growers with fee hike The Weekly Times",
    "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "41ed11e1e2ea",
+   "title": "AfCFTA: Govt urged to link ports with industrial, agricultural hubs",
+   "original_title": "AfCFTA: Govt urged to link ports with industrial, agricultural hubs",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYkdTaVBCcjNGdG1zLUdXbzZfcmlkVkF4TEVrUHM2QjlKeHN1QUEyQzFRQVNFd2xnSkwzX3BicG52UjhsNnZ3ZGZ5NHhnV08zVzQyaVpPWkltYU9RdnlWYlhBRHFyMTZPXzZzNTV6czk0bERXbnVtV0xobk9PVGUzUWVGZkJvOUV5SVdpOXV6MDNzZ3k2blhQeklrM3FOT1lMcEgwV2pRQ0dCTWJzVFJWN1ByOA?oc=5",
+   "source": "The Guardian Nigeria News",
+   "published": "2026-12-30T03:00+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "ports",
+   "categories": [
+    "ports"
+   ],
+   "priority": "low",
+   "score": 5,
+   "regions": [
+    "Africa"
+   ],
+   "tags": [
+    "port",
+    "ports"
+   ],
+   "summary": "AfCFTA: Govt urged to link ports with industrial, agricultural hubs The Guardian Nigeria News",
+   "why": "Competitor or partner port development on the Baltic.",
    "summary_method": "feed"
   },
   {
@@ -4356,6 +4898,59 @@
    "summary_method": "feed"
   },
   {
+   "id": "f14fdbe35b60",
+   "title": "What Comes Next for Cuba After the U.S. Strikes on Havana",
+   "original_title": "What Comes Next for Cuba After the U.S. Strikes on Havana",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzlJeW9EclhTc1owQUxLSHkxbTM3T0c2OVl3Z09DOG5VY2FpSmRVd3NXR2pNbm9senVEajFoYlNDNVJQdGpPM3VaSV8tTUFjaGhpd1NFSEhYeUJqRXRHZVhicWxxRkF1TG9KTjVHSktFUWl0RnExR3R2dG94MjdKWWd2a0VuRGlSNy1Sdmw0Z1ZzNVNjQVBFLWFSc3FBWjM3bGJCRFVuNE1SRjjSAbABQVVfeXFMTkM3TDd4Qm10R05WMGpvbWlfTlE3c2dUTmVTTUlBVW9NY1kxdmpZMDRDRWpzcEItWjdSOUxUc201Vy1MRjVYMHhTQVJ5UWZYMENjQjdfMjJ1SnItdVVMZjI1cVQ4S3hkZVZ0Q1FVYnFFNHkyX3duN2JNZlVvU2ZlN0lnWUJYS2wxS2JJOFV4U3BnNFdSeEtBRVk4QlZQbExiV2NobEs3MUF1d1JrSExPSnQ?oc=5",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "published": "2026-12-29T19:00+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities"
+   ],
+   "priority": "low",
+   "score": 5,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "crude",
+    "oil price",
+    "prices"
+   ],
+   "summary": "What Comes Next for Cuba After the U.S. Strikes on Havana Crude Oil Prices Today | OilPrice.com",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "26b6572e1183",
+   "title": "Historic Paraguay River Flood Inundates Ports, Paralyzing Up to 75% of Infrastructure",
+   "original_title": "Historic Paraguay River Flood Inundates Ports, Paralyzing Up to 75% of Infrastructure",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRWhCV0lUWjZtbXBMSWZnQTVndlV5SWgyek1vYWgwTmM3ZzhjRGRyLVk3SjlabHRyQnlBazk5UmNOWHloWVJITEZYVjY1N0RvdE9OdHV0ZTBFTDJvQ0I4aWlPZzhzMXNkSzFrc3R1cHdaVHAyNlFuRnR1UlJNT2VZbzZjdlo3ek5NbmlPVnlOWVJQRzM0SWx1X1NiM2tuMEQ0T0ZBY2U1Y0J3UWRJVjNJVF8zcVAwV3hHQUpiQmpnNjFMTUp5SmxGcUp3?oc=5",
+   "source": "Data Portuaria",
+   "published": "2026-12-29T18:25+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "ports",
+   "categories": [
+    "ports"
+   ],
+   "priority": "low",
+   "score": 4,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "port",
+    "ports"
+   ],
+   "summary": "Historic Paraguay River Flood Inundates Ports, Paralyzing Up to 75% of Infrastructure Data Portuaria",
+   "why": "Competitor or partner port development on the Baltic.",
+   "summary_method": "feed"
+  },
+  {
    "id": "d490fab76ab4",
    "title": "Portonave Brings Two New STS Cranes into Operation After R$145 Million Investment",
    "original_title": "Portonave Brings Two New STS Cranes into Operation After R$145 Million Investment",
@@ -4438,6 +5033,33 @@
    ],
    "summary": "European navies expand drone fleets and autonomous units: 2027 preview Breaking Defense",
    "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "02ebf8b4f357",
+   "title": "Link Logistics Sells 2.2M SF of Atlanta Industrial for $334M",
+   "original_title": "Link Logistics Sells 2.2M SF of Atlanta Industrial for $334M",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXh5Y0xrd2h5SmlMMmZsbDBhUEt5Sm5TRFVXTnFBSEF3d095R294XzlqOGtNYS15WkkxTUJvcFB5LTZMNXdtZGZzSWVmbWo3eEdRVjhWUXVlM1Q0SFBZWnZQbURkTmlLUy03X0gwLXdfZWNodFlZY0NCODRCY2RQY3c2Z1dpdnJVXzVwNXZB?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-29T16:58+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "mna",
+   "categories": [
+    "mna",
+    "shipping"
+   ],
+   "priority": "low",
+   "score": 4,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "logistics",
+    "sells"
+   ],
+   "summary": "Link Logistics Sells 2.2M SF of Atlanta Industrial for $334M Yahoo Finance",
+   "why": "Consolidation move among ports, forwarders or rail operators that can shift competitive position.",
    "summary_method": "feed"
   },
   {
@@ -4645,6 +5267,32 @@
    "summary": "A man looks as the LNG tanker DUHAIL crosses through the Suez Canal April 1, 2008. REUTERS/Stringer/File Photo Qatar’s liquefied natural gas shipping fleet is coming under increasingly frequent attack as Iran’s campaign against commercial shipping intensifies in the final days of 2026, with another Nakilat LNG carrier struck in the Strait of Hormuz on Monday. Qatar Gas Transport Company (Nakilat) confirmed that its LNG carrier Bu Samra was hit by multiple unidentified objects while transiting the strategic waterway on December 28. Six Nakilat LNG carriers have now been struck since the war began on February 28, including the Al Rekayyat , Al Mayeda , Umm Slal , Al Kharsaah , Al Shamal and Bu Samra . According to Kelly, Iran’s Islamic Revolutionary Guard Corps (IRGC) has struck seven Qatari vessels since the conflict began, four of them in just the past 22 days, underscoring the accelerating threat to Qatar’s maritime energy exports. The latest attack comes amid a fresh wave of incidents reported by United Kingdom Maritime Trade Operations (UKMTO), which has issued six additional attack warnings involving commercial tankers since its previous batch of reports. Five involved direct projectile strikes on vessels transiting the Strait of Hormuz between December 26 and 28.",
    "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
    "summary_method": "extract"
+  },
+  {
+   "id": "6eb9166195a1",
+   "title": "Zero-Emission Ports: Why Dynamic High-Voltage Cables Matter",
+   "original_title": "Zero-Emission Ports: Why Dynamic High-Voltage Cables Matter",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kVHVJdFBmQ2RwQmZLQ3VtTTVnbEo3ZEFvSEMwV01wVlpMVTg0TERzTDdXQnkwdjBpR1BMWVV6TzRNS3lVLXQ2Q25VeXpFbFVXeWJ6ZER3bzZRU2NiN0tOWA?oc=5",
+   "source": "Impakter",
+   "published": "2026-12-29T15:52+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "ports",
+   "categories": [
+    "ports"
+   ],
+   "priority": "low",
+   "score": 4,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "port",
+    "ports"
+   ],
+   "summary": "Zero-Emission Ports: Why Dynamic High-Voltage Cables Matter Impakter",
+   "why": "Competitor or partner port development on the Baltic.",
+   "summary_method": "feed"
   },
   {
    "id": "888442e3c478",
@@ -4939,6 +5587,31 @@
     "reshoring"
    ],
    "summary": "Global Industrials 2027: Automation and Reshoring Drive Capital Expenditure kalkine.ca",
+   "why": "Shift in trade routes, sourcing or logistics demand that can change cargo volumes through Polish ports and corridors.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "592af55586fd",
+   "title": "The PV Review, 2026: Global inverter industry redrawn by policy upheaval and regional reshoring",
+   "original_title": "The PV Review, 2026: Global inverter industry redrawn by policy upheaval and regional reshoring",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd21jOXBNVWwzdE40QWZJOTFlYVFSbDAwTVlZOUs4a3QwaHJXdVJHeUJKdmFvcmtwTDVZeXlNVjJ6Tk1XVUw0T2lkcEh2a0pvZTBaWURqRVluUHYtZXpKdkkxdFh6ZS0yQ0dXaFRxR3VyaVZ3Y3VTYldvWVlyR2ZBeHpNOVA1QmpyYTBhWmVPc0dRSjEyTk9SNG9ybVhLUTZN?oc=5",
+   "source": "PV Tech",
+   "published": "2026-12-29T14:00+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "supplychain",
+   "categories": [
+    "supplychain"
+   ],
+   "priority": "low",
+   "score": 4,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "reshoring"
+   ],
+   "summary": "The PV Review, 2026: Global inverter industry redrawn by policy upheaval and regional reshoring PV Tech",
    "why": "Shift in trade routes, sourcing or logistics demand that can change cargo volumes through Polish ports and corridors.",
    "summary_method": "feed"
   },
@@ -5562,6 +6235,35 @@
    "summary_method": "extract"
   },
   {
+   "id": "c58756a27368",
+   "title": "APM Terminals Barcelona receives two MalaccaMax cranes from ZPMC",
+   "original_title": "APM Terminals Barcelona receives two MalaccaMax cranes from ZPMC",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05NV9JcEhIdy0tUDg2WjUxYV84b0tCZXFiQjdWazFWQ1F2RWJ4VloyUjI5dlp3cWdnVlg3aV9wRzk5bndiMUt5SHNyS0l2a2FFM2M0eTgzTjd0YmF5cGNKUUpLUkRYUlkzbENrZDNZLVlKQUFLaVE?oc=5",
+   "source": "Cranes Today",
+   "published": "2026-12-29T10:48+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "equipment",
+   "categories": [
+    "equipment",
+    "ports"
+   ],
+   "priority": "medium",
+   "score": 12,
+   "regions": [
+    "Western Europe"
+   ],
+   "tags": [
+    "crane",
+    "cranes",
+    "terminal",
+    "zpmc"
+   ],
+   "summary": "APM Terminals Barcelona receives two MalaccaMax cranes from ZPMC Cranes Today",
+   "why": "New handling, rail or terminal technology relevant to capex planning and terminal productivity.",
+   "summary_method": "feed"
+  },
+  {
    "id": "05e5130f9c8c",
    "title": "Poland fines RTV Euro AGD owner PLN 10 million for obstructing antitrust search",
    "original_title": "Poland fines RTV Euro AGD owner PLN 10 million for obstructing antitrust search",
@@ -6054,6 +6756,33 @@
    "summary_method": "feed"
   },
   {
+   "id": "5c867d71602f",
+   "title": "Port Freeport receives six 245-tonne gas engines for KPUB plant",
+   "original_title": "Port Freeport receives six 245-tonne gas engines for KPUB plant",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQmFkTU5LTUNmOVo2THdtZXFfV2VVMzdSeU5jakxoUkEtT180UGpWQ3RSTTNKbHJ2OVpVVzJOV0xreUpEeGtDUEVucmxqb2cwOUUxaWpGRFZsUVkyYVhUbTg5MzJCcjNoZV95M29OaU9xT2RPN29mOHNJUV9tN04xalB0VmFSUVhqT3BNWFVsQi1zUk9tdlhjcndsU01xa2s5RGN1OTFRX3BOQmVxSEstdFl5S1BVZzUyZnNYMjN0bHRxQQ?oc=5",
+   "source": "Heavy Lift & Project Forwarding International",
+   "published": "2026-12-29T07:36+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "shipping",
+   "categories": [
+    "shipping",
+    "ports"
+   ],
+   "priority": "low",
+   "score": 5,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "forwarding",
+    "port"
+   ],
+   "summary": "Port Freeport receives six 245-tonne gas engines for KPUB plant Heavy Lift & Project Forwarding International",
+   "why": "Freight market or carrier development affecting vessel calls and rates.",
+   "summary_method": "feed"
+  },
+  {
    "id": "3abcc0f9e923",
    "title": "MAI contracts an offshore patrol vessel and an aircraft to monitor the Black Sea and Romania’s external borders",
    "original_title": "MAI contracts an offshore patrol vessel and an aircraft to monitor the Black Sea and Romania’s external borders",
@@ -6215,6 +6944,32 @@
    ],
    "summary": "Tanker profits soar as freight rates hit records amid conflicts and droughts Financial Times",
    "why": "Freight market or carrier development affecting vessel calls and rates.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "25663b34b834",
+   "title": "MSC Expands West Africa–Asia Network with Three New Port Calls",
+   "original_title": "MSC Expands West Africa–Asia Network with Three New Port Calls",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUFBHYmU3MEhRNVZ6X3h1ZFJVN2tjMEhSeW5fTmRGR2U3VFFJSWVIdjB6cGRadG9VUF9LQzRuek5UaUt2TDI2SmJwdklhb1BPeEVfOGJMMDNnb0VDa1BaTkF6alAwMERmQWxxc05Bekd1VndqZzdFVlZlQVA0a0tfa2xTSm4xVWM1cXd3R2tfaEVjOGpRN0xn?oc=5",
+   "source": "Ships & Ports",
+   "published": "2026-12-29T03:56+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "ports",
+   "categories": [
+    "ports"
+   ],
+   "priority": "low",
+   "score": 5,
+   "regions": [
+    "Africa"
+   ],
+   "tags": [
+    "port",
+    "ports"
+   ],
+   "summary": "MSC Expands West Africa–Asia Network with Three New Port Calls Ships & Ports",
+   "why": "Competitor or partner port development on the Baltic.",
    "summary_method": "feed"
   },
   {
@@ -8465,6 +9220,33 @@
    "summary_method": "feed"
   },
   {
+   "id": "c399097f6359",
+   "title": "China Tianying ships first e-methanol shipment to Europe",
+   "original_title": "China Tianying ships first e-methanol shipment to Europe",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmVVbk9Od2RlYk1kTWxfSE9mdEN5SDZya04yZ3FmVmI2ekQzLU5HbWR2ak01MFlFdTVlT250T3kxUms3bXpIN0tLbjQ5Z1JmajYtbzJQeU5EN0JKWUpaSklyUDZ5dFVYc2ZVYUZrZ0hmbDJ2OHktSnVqLXJuZFNma01ENHBfekxhem9LTl9kMTBlN1QwUXNsRUIxeDdJdThtRUVaMmNZTnFsX0p0?oc=5",
+   "source": "Quantum Commodity Intelligence",
+   "published": "2026-12-28T08:00+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "commodities",
+   "categories": [
+    "commodities",
+    "geopolitics"
+   ],
+   "priority": "low",
+   "score": 4,
+   "regions": [
+    "Asia"
+   ],
+   "tags": [
+    "china",
+    "commodit"
+   ],
+   "summary": "China Tianying ships first e-methanol shipment to Europe Quantum Commodity Intelligence",
+   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "feed"
+  },
+  {
    "id": "2d862e2394f4",
    "title": "Donald Trump zarządził atak na Kubę. Amerykańskie wojsko uderzyło w port w Hawanie",
    "original_title": "Donald Trump zarządził atak na Kubę. Amerykańskie wojsko uderzyło w port w Hawanie",
@@ -10511,6 +11293,33 @@
    ],
    "summary": "Mozambique’s €40 Million Nacala Grain Terminal Could Reshape Southern Africa’s Food Supply Chains Uchumi360",
    "why": "Shift in trade routes, sourcing or logistics demand that can change cargo volumes through Polish ports and corridors.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "6d2d1970b0fe",
+   "title": "DP World's Cochin terminal handles 8.09 lakh TEUs in January-November 2026, beats full-year 2025 growth with 13.5 per cent rise",
+   "original_title": "DP World's Cochin terminal handles 8.09 lakh TEUs in January-November 2026, beats full-year 2025 growth with 13.5 per cent rise",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOY3ZPQm1HQUlzdk15SF9wU0RIYlZxMEUtYVpiWDk3QTNhWXNXN3R0dTg2VUdQZ242OEdmOEtDZ2tWU3ZUcjV0U1hmY09XZmtsQjlGVmNTYlF6N1ZJbldodF9rR25vRFY5b3BTX3BPeTkydVRVbm1tSXB1TWIxbFNOd0YxWkZTVGdGYTVJUTVlWXAxc2VKNFMzNjFFWDR3V2dJTVU2RHdXcTNwYS10UEJNcFd4TXU1VWMwMDg3Z2pYTHRDTEtub3psNjRqY0cwa3dQUTRfY05YanFEc2dVeXJtak9SQWQyUWxsaG1ZSmRndHZaVFM2NnBJMlBZM1NRVXFSVU5EWXJSRGtNZw?oc=5",
+   "source": "PropNewsTime",
+   "published": "2026-12-26T18:30+00:00",
+   "added": "2027-01-01T00:48+00:00",
+   "lang": "en",
+   "category": "ports",
+   "categories": [
+    "ports",
+    "shipping"
+   ],
+   "priority": "low",
+   "score": 4,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "terminal",
+    "teu"
+   ],
+   "summary": "DP World's Cochin terminal handles 8.09 lakh TEUs in January-November 2026, beats full-year 2025 growth with 13.5 per cent rise PropNewsTime",
+   "why": "Competitor or partner port development on the Baltic.",
    "summary_method": "feed"
   },
   {
@@ -15865,834 +16674,6 @@
    "summary": "SMM Stainless Steel Scrap Flash | EU review finds India’s metal scrap processing capacity exceeds domestic generation Shanghai Metals Market",
    "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
    "summary_method": "feed"
-  },
-  {
-   "id": "8324ddc8c836",
-   "title": "[SMM Iron Ore] The average profit of imported iron ore this period rebounded from -3.87 yuan/mt to -3.48 yuan/mt",
-   "original_title": "[SMM Iron Ore] The average profit of imported iron ore this period rebounded from -3.87 yuan/mt to -3.48 yuan/mt",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQR1JuLWFUbkIyZmI0ejcwQ1ZLUlFzanVncGtxYWhpWFoxSnduUThrT3Y3NkRiQmxkZXV4MkdWZjFiNHpmMHBiS09mN2dHZzEtdkZuVjdGeGhnMUNFYXlPcURYRnNYRXgtalFQMEV6bUluNVZ6d1VBaTRKWkJZTzNEa0tBc0VXbDRYeGdDM2lmSnNXbUt6YUZYNkQ5dWI1V1ZNUTd5QUlhN0JwUUxTYzN0alZKbmZTdkI4SlAwSVJaMGVCcUpBWDZOUWpQVldBMkkxZlBCQzRFdURRWkFYVzdOWFYtWS1DT3JZMzZWQXluRDBWUUw1UnY4WVVVUzUxcjJ4YmMxZUFkb1oyVjBoRVE?oc=5",
-   "source": "Shanghai Metals Market",
-   "published": "2026-12-24T03:00+00:00",
-   "added": "2026-12-26T22:51+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities"
-   ],
-   "priority": "low",
-   "score": 4,
-   "regions": [
-    "Asia"
-   ],
-   "tags": [
-    "iron ore"
-   ],
-   "summary": "[SMM Iron Ore] The average profit of imported iron ore this period rebounded from -3.87 yuan/mt to -3.48 yuan/mt Shanghai Metals Market",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "79c63749bfed",
-   "title": "Centre-State panel to finalise modalities for acquisition of 49% stake in Mulapeta port by Vizag Port Author..",
-   "original_title": "Centre-State panel to finalise modalities for acquisition of 49% stake in Mulapeta port by Vizag Port Author..",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPc1Z3VWVVVThBcjNXOHRRZUpaS09fUTZkR25pdDZYc0t0QzBTRHFucHU0elduTFlZLUpYWGR0cXlsTUJlTTRZN2VZRFhVMzlIZTZ3dFJIUFJrUEhpNUlhQTFXOHlMSGs1SkxhVWU0VHFITjNURVRnUmZPejVMY3NOOThDbWkwMjN2WWRxbmdleGpMcGUwN2w3WEZhdU9FTU1IVG1sd3dQcUVTamgtWFAxRzhTU0hBb3FKQTFMdlNQRS1BMFVxS0VUcHZEZW1takYyYzVCVUZpcW5PTTNuN2VzaDdQWVJDOGRfcWlSQ2tKdkd6ZmJmODFTOTVfSUh5V2VnUjN1UTliNnNrSjRNV2cxSEtuY211UdIBlgJBVV95cUxPc1Z3VWVVVThBcjNXOHRRZUpaS09fUTZkR25pdDZYc0t0QzBTRHFucHU0elduTFlZLUpYWGR0cXlsTUJlTTRZN2VZRFhVMzlIZTZ3dFJIUFJrUEhpNUlhQTFXOHlMSGs1SkxhVWU0VHFITjNURVRnUmZPejVMY3NOOThDbWkwMjN2WWRxbmdleGpMcGUwN2w3WEZhdU9FTU1IVG1sd3dQcUVTamgtWFAxRzhTU0hBb3FKQTFMdlNQRS1BMFVxS0VUcHZEZW1takYyYzVCVUZpcW5PTTNuN2VzaDdQWVJDOGRfcWlSQ2tKdkd6ZmJmODFTOTVfSUh5V2VnUjN1UTliNnNrSjRNV2cxSEtuY211UQ?oc=5",
-   "source": "ET Infra",
-   "published": "2026-12-24T02:56+00:00",
-   "added": "2026-12-24T09:52+00:00",
-   "lang": "en",
-   "category": "mna",
-   "categories": [
-    "mna",
-    "ports"
-   ],
-   "priority": "medium",
-   "score": 9,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "acquisition",
-    "port",
-    "stake"
-   ],
-   "summary": "Centre-State panel to finalise modalities for acquisition of 49% stake in Mulapeta port by Vizag Port Author.. ET Infra",
-   "why": "Consolidation move among ports, forwarders or rail operators that can shift competitive position.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "1ee6a6758bef",
-   "title": "Australian miner Fortescue looks to India, Southeast Asia to diversify iron ore sales after China dispute",
-   "original_title": "Australian miner Fortescue looks to India, Southeast Asia to diversify iron ore sales after China dispute",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOWm1FMUNZR0JNdF80WUxuaE94N08wMzM4OVVqdmZiT3E5cHRSZEd4U0Y2ZlNkTkZqRklZa2o5anhQbDdPS1NTUlA2b0NnY3BWQXZmRHNlbFhldmd3N2NicmVBU1hIWjFrRm9fa21haURQVElYeXBXMldvR1lCbHBvdVFQcFo1WW1CUkpDWU81UTJRak5NYWxJT1FPOU9YVGlDRGZ0VGl2NTRwbDVkOExmdjJYZXRRdEx1bFctTVJjVUdKRWdPdWo4RmZTajNKbFBJX1VTb1BfTzdvTmgwZFIxTmdNNE5NQWNfZGpxS0pyTVZOb3RRRHpMNlZHcUs0UnBmN0pnb3l4eEFaaWlfeVpFVlctTVVheUxEVVo4b19GTV84QdIBpwJBVV95cUxOcm80eUoxVUVvc0hRT29ldEJnbDR3bXNHa042a2hheFVWUWdNeHo3NXBNRHd2c0czZXJnUGFxQm4wdW9Hc2VJbklueUFRYWlpdm9URG5rMWMxOVY1SDV6cy1Sc0sxMjNXR0N4eWpoWE03U2pRXzBRb1lUZGNfZXZFaE5INkhiZXFORThHb0dLZWxtWHZNR0l6YnRJcVMwRXd0aEszNUd1YUdjMFpRRUpnZGY4bXV5OFpEZDMzZ0RFSjlqbV9MSnRTS0R1S2IwX3JacUZ6bE5NaW54MExtLWdDWE5jbjFhMFI5bjVYbVdEN1FuTUhfQ1ZTNDJZY1FaTG84dXdiYUJzaU5maG45UHJ4V0J6Ukhta2ZDVk1BRUp1RXg4QVplREhz?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-24T02:44+00:00",
-   "added": "2026-12-26T07:56+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities",
-    "geopolitics"
-   ],
-   "priority": "low",
-   "score": 5,
-   "regions": [
-    "Asia",
-    "Oceania"
-   ],
-   "tags": [
-    "china",
-    "iron ore"
-   ],
-   "summary": "Australian miner Fortescue looks to India, Southeast Asia to diversify iron ore sales after China dispute The Economic Times",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "42cc4ca77911",
-   "title": "Cranes are pictured near a port during the APEC summit in Shenzhen, Guangdong",
-   "original_title": "Cranes are pictured near a port during the APEC summit in Shenzhen, Guangdong",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ3dseWltQ2picDZWZnJvMExfSHZvZDdyZWhvdWFNVVZWQ3ZxejRMVEZ6LS1XTTdFSFdWSUx2bnRHNmUwU1czQUFlOTJPaEN4d19XQlRMR081S0labHBRcTJKaVAtVmdqQl82QmxEbFl6bHBGWlR2UmcwcEdlTl9zZVU4YzZVMk00bmw2RlBQTlRJczJTTi1IVUFJTk9OTFZDakdNWG9lZXMzVUxubFczSDJWVVJyeFpnbl9XWktCU0FLTEk1T3FISUFWS2JzX0lkQk94bWVBakZCRGZobldsaU9JdnVYcTRDNjg2dEFCMmhGV0FmX3pwMkRDYmxubGIt?oc=5",
-   "source": "The Daily News | Texas' Oldest Newspaper",
-   "published": "2026-12-24T02:43+00:00",
-   "added": "2026-12-24T17:00+00:00",
-   "lang": "en",
-   "category": "equipment",
-   "categories": [
-    "equipment",
-    "ports"
-   ],
-   "priority": "medium",
-   "score": 9,
-   "regions": [
-    "Asia"
-   ],
-   "tags": [
-    "crane",
-    "cranes",
-    "port"
-   ],
-   "summary": "Cranes are pictured near a port during the APEC summit in Shenzhen, Guangdong The Daily News | Texas' Oldest Newspaper",
-   "why": "New handling, rail or terminal technology relevant to capex planning and terminal productivity.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "b83cec2547d4",
-   "title": "European FOB Dutch Mill Rapeseed Oil (Argus)",
-   "original_title": "European FOB Dutch Mill Rapeseed Oil (Argus)",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm56RWZwNlg0YVZKNzdXM1ptVU44QlVGanhXMktVVS1Jcnl3UDYzRnN2WmV6RFVwZVhtOVQ4UWgydHJVTWRnYTFIZHJLUGdoRzV0Rlg0cmx2a0hpTVZqcldsQ2szcVlJWV9kSXU2Nl9nNTBxdFpfLTEtNXpjVWNKSXZXelQyTUFrcVY2NHd6ai1ELXhGeHJpM2Qwa3U?oc=5",
-   "source": "CME Group",
-   "published": "2026-12-24T02:16+00:00",
-   "added": "2026-12-26T07:56+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities"
-   ],
-   "priority": "low",
-   "score": 4,
-   "regions": [
-    "Western Europe"
-   ],
-   "tags": [
-    "rapeseed"
-   ],
-   "summary": "European FOB Dutch Mill Rapeseed Oil (Argus) CME Group",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "e62adc8f0754",
-   "title": "Korea Shipowners' Association chief vows to boost shipping competitiveness, expand energy transport on national-flag vessels",
-   "original_title": "Korea Shipowners' Association chief vows to boost shipping competitiveness, expand energy transport on national-flag vessels",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtQmZkU00wdUpON0REdVVYNDdCREkyQWt6bmVyc1hUMURLUXhhUE9aVXZiS2pnUTZNOEdyWDZtNk5yNmVoRklHSXkwWnlkcThkRnJSTnExSQ?oc=5",
-   "source": "헤럴드경제",
-   "published": "2026-12-24T01:58+00:00",
-   "added": "2026-12-26T07:56+00:00",
-   "lang": "en",
-   "category": "shipping",
-   "categories": [
-    "shipping"
-   ],
-   "priority": "low",
-   "score": 6,
-   "regions": [
-    "Asia"
-   ],
-   "tags": [
-    "shipowner",
-    "shipping",
-    "vessel"
-   ],
-   "summary": "Korea Shipowners' Association chief vows to boost shipping competitiveness, expand energy transport on national-flag vessels 헤럴드경제",
-   "why": "Freight market or carrier development affecting vessel calls and rates.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "232e1b1ab6a9",
-   "title": "US and China extend their trade truce: Will American farmers see more soybean sales?",
-   "original_title": "US and China extend their trade truce: Will American farmers see more soybean sales?",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVnFyWlNFQ0h3YVdIYWhUWDEyc2hkRjk0UV9mWWlJZGpDc1F1TEdTVkZOelRlRFc3dVhORm1ESGY4Yl81dHZZaW9fVzlLb0J1a2pzWjRONkM3c3oxYnhzSUk5UjB3MWhpUE1Wbk8wVFFTSkhkV0JCSm9ZdTZsNVhVYlZvTWxheXM2ZEgtTUE2TWFEU3ZmZ0FWTDBXX2xuUGFxTkUtNzdwcVhzVDRLV3RlZ2JTTzVkUi1OVVE?oc=5",
-   "source": "AgroLatam",
-   "published": "2026-12-24T01:31+00:00",
-   "added": "2026-12-25T09:20+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities",
-    "geopolitics"
-   ],
-   "priority": "low",
-   "score": 4,
-   "regions": [
-    "Asia",
-    "North America"
-   ],
-   "tags": [
-    "china",
-    "soybean"
-   ],
-   "summary": "US and China extend their trade truce: Will American farmers see more soybean sales? AgroLatam",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "0bc357b467aa",
-   "title": "Four STS cranes ordered for Georgia Ports Authority, United States. News story in Forkliftaction News",
-   "original_title": "Four STS cranes ordered for Georgia Ports Authority, United States. News story in Forkliftaction News",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUkN6WDEybWpmZk8xZ01HTWhELVp2N2dnc2J1VjN2QmpNR3ljS25vcXVfWHVja3Y2T2xnUUpENDJmVzJ2eTFDeHJFOWs3Sk5Eb3h6b2dfd045eFNXN0x6dmpkWlJrajJ6VTZpa3hqWEhXRUI5bnJpd3BsTFpXanM0dDZMN1pUUzc3TmxsRnRCUmdESFh1U3g3WUhjZEplZjJCckE?oc=5",
-   "source": "Forkliftaction",
-   "published": "2026-12-24T01:28+00:00",
-   "added": "2026-12-24T17:00+00:00",
-   "lang": "en",
-   "category": "equipment",
-   "categories": [
-    "equipment",
-    "ports"
-   ],
-   "priority": "medium",
-   "score": 14,
-   "regions": [
-    "Ukraine & Black Sea",
-    "North America"
-   ],
-   "tags": [
-    "crane",
-    "cranes",
-    "port",
-    "ports",
-    "sts crane"
-   ],
-   "summary": "Four STS cranes ordered for Georgia Ports Authority, United States. News story in Forkliftaction News Forkliftaction",
-   "why": "New handling, rail or terminal technology relevant to capex planning and terminal productivity.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "973c6f9fbd4e",
-   "title": "Aurizon (ASX:AZJ): ASX 100 Rail Freight Group Secures a Coal Network Approval",
-   "original_title": "Aurizon (ASX:AZJ): ASX 100 Rail Freight Group Secures a Coal Network Approval",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTU1XQ2lSNW9tZHRWZVI2Sk4xaXFoMDFfM05yRW01MTR3T3JnM3dyTVZVYXYtY0Z0MXRQV3BDLUllOGxFcmNyeEFjcHJrb0JLZnBrQ1Vld0VyUDk4VTh1Uzh4MnZwUThucDQ1N2tGdHVTcjFrQ0l6UXV6YWVneHdxU3NHTW01MnZCRlQ0eFBzSmFPOUZ0T0l1OFFhcFZtUFFtaFctZmVyX1FUYXh1Mlc0NDlMYWJHNzgwRE40?oc=5",
-   "source": "Kalkine Media",
-   "published": "2026-12-24T00:58+00:00",
-   "added": "2026-12-25T16:43+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities",
-    "rail"
-   ],
-   "priority": "low",
-   "score": 7,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "coal",
-    "rail freight"
-   ],
-   "summary": "Aurizon (ASX:AZJ): ASX 100 Rail Freight Group Secures a Coal Network Approval Kalkine Media",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "1a2de94b3a1d",
-   "title": "Asia-US container freight rates rebound as tariff uncertainty and early shipments drive demand",
-   "original_title": "Asia-US container freight rates rebound as tariff uncertainty and early shipments drive demand",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMHdFOFAtU0w1THUwTmg1UXJNWkZNMW1TZEQzUzUxQ3lJODVwamZ1MENMand5QUFrc1o5WXBFeXM1bENjaF8zVXFsNEhxSTB4WlNBUlFCbVNta2pjdjJJbEhMZnNVZFZSbDRBZ0ZXeW5NNHNia2Z5T0hrS3JYM21NMkptQWNPT2hzTW5UbnBBYWV0UE9QT2h4UktIRHBkNjZuZTF4bW5DU1BxY1lDNXBQSUZqYzQwcUxZWDhKNG50Z2JXdW1LTXc?oc=5",
-   "source": "Maritime Gateway",
-   "published": "2026-12-24T00:57+00:00",
-   "added": "2026-12-24T09:52+00:00",
-   "lang": "en",
-   "category": "shipping",
-   "categories": [
-    "shipping",
-    "regulation"
-   ],
-   "priority": "low",
-   "score": 5,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "freight rate",
-    "tariff"
-   ],
-   "summary": "Asia-US container freight rates rebound as tariff uncertainty and early shipments drive demand Maritime Gateway",
-   "why": "Freight market or carrier development affecting vessel calls and rates.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "d8eca3e21256",
-   "title": "[Special Edition] Kalmar - 80,000 Moves That Inspire: Lechman’s Dream Keeps Growing",
-   "original_title": "[Special Edition] Kalmar - 80,000 Moves That Inspire: Lechman’s Dream Keeps Growing",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORTlmcUJ3bmhKaWFiRm9jQmpkaTlDVVdTQmV4TXcxYnExNk9BRjNTRVkyMGRhZDZfencyQzE1Wi0wSHFVWi1qVDcySEd0Y2xtYVQ0cVNlX2szMlpzd2x6cnk1M2tJRlJNX3FyYmViWEtMUGRaS3N3Ul8xblp2dElLWXRTaUY5cGtXUGhtR2pTVG1raXpnTkpHNXhPN2tOMXlobXczNjJSOA?oc=5",
-   "source": "PortalPortuario",
-   "published": "2026-12-24T00:57+00:00",
-   "added": "2026-12-26T01:49+00:00",
-   "lang": "en",
-   "category": "equipment",
-   "categories": [
-    "equipment"
-   ],
-   "priority": "low",
-   "score": 4,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "kalmar"
-   ],
-   "summary": "[Special Edition] Kalmar - 80,000 Moves That Inspire: Lechman’s Dream Keeps Growing PortalPortuario",
-   "why": "New handling, rail or terminal technology relevant to capex planning and terminal productivity.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "25761999a533",
-   "title": "Kakinada and Krishnapatnam ports offer 50% tariff incentives to promote coastal shipping",
-   "original_title": "Kakinada and Krishnapatnam ports offer 50% tariff incentives to promote coastal shipping",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT1loZ2R5ZlVsRzVyeG1aM3VhVmpLYk5yNnNFVmw4aF9nbjVfSE1JN0N3QkFseE5NelI3cF8zS1V6M3FQV1NRcWxlOVVEdFN0NkJ5VnpoS25vTmw1cnBadXBqeFNRR0tPZVhSalIxcmpGVFU1Qzg2VDAtV1FpQ1laLVZFUnM1MWpQekpqV1ZEeFdqaGdfX1YySWVXc01GYUpnRjVTamJFVG9KOU1JbFBuMzJSS3BmMFFMbXlscQ?oc=5",
-   "source": "Maritime Gateway",
-   "published": "2026-12-24T00:32+00:00",
-   "added": "2026-12-26T22:51+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports",
-    "regulation",
-    "shipping"
-   ],
-   "priority": "medium",
-   "score": 9,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "port",
-    "ports",
-    "shipping",
-    "tariff"
-   ],
-   "summary": "Kakinada and Krishnapatnam ports offer 50% tariff incentives to promote coastal shipping Maritime Gateway",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "7056efa5807b",
-   "title": "Roberto Scotti, Bolzoni Group | Barry D Black, Taylor Machine Works | Mikko Lepistö, Konecranes.",
-   "original_title": "Roberto Scotti, Bolzoni Group | Barry D Black, Taylor Machine Works | Mikko Lepistö, Konecranes.",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hR3dQcVRIMVBhWUhFeW9QYUc5VWVzRWNYN0I4MXpxdEpobDhGdEhpMWZLbjdFVFE0VjlaRmFMdFpjYWRpcU42M0RvbHQ1Um5hZnlCRUU3ZGFZY2VZYzBZTFFOUl9vV2V4eVpsQUhBZkc?oc=5",
-   "source": "Forkliftaction",
-   "published": "2026-12-24T00:05+00:00",
-   "added": "2026-12-26T01:49+00:00",
-   "lang": "en",
-   "category": "equipment",
-   "categories": [
-    "equipment"
-   ],
-   "priority": "low",
-   "score": 4,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "konecranes"
-   ],
-   "summary": "Roberto Scotti, Bolzoni Group | Barry D Black, Taylor Machine Works | Mikko Lepistö, Konecranes. Forkliftaction",
-   "why": "New handling, rail or terminal technology relevant to capex planning and terminal productivity.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "f981830edc38",
-   "title": "Coal Demand Hits Record, Defying Peak Forecasts",
-   "original_title": "Coal Demand Hits Record, Defying Peak Forecasts",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRDlOSEhyQ2ROSTduR0dGYVpEejEyTHg4SG1JVjg2dDZnTVF5alFjbGg4S002V1R4MHF3OUR3TTlDS3lHMlhXX083M0xJM3J3RVBrVWVJeUhMN2M1bGU1d1BmY0RDdTJCdERoSWVoRDVtRkNkVzJSRDhXbG84cElqVzdxU3B5UQ?oc=5",
-   "source": "NAI500",
-   "published": "2026-12-23T23:42+00:00",
-   "added": "2026-12-24T09:52+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities"
-   ],
-   "priority": "low",
-   "score": 4,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "coal"
-   ],
-   "summary": "Coal Demand Hits Record, Defying Peak Forecasts NAI500",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "d9e929e7b150",
-   "title": "Australian Dollar extends winning streak to five with no support from iron ore",
-   "original_title": "Australian Dollar extends winning streak to five with no support from iron ore",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVndocEsxUE5FNEpvWktfWmtaTVhmanYxdzhkaHNLS0NqVzAyNXZ2T3lFdDV5RlBKQXdlT2ViWVY5cms3VUdkYmR5THFCZTNhcU90UHV1QmtQb0QzNkdDODBCcFE1YWhpYzB1YWFJR2d6QkVWZk1jT0VEWFVpMUl0OWlOdnlMZ2J4ZWNBcnVHTTRzaTNYYjhjd1g0VGhDODA2YjluaEdKVE83eGE5YlRUbHpmcS1TQ0t2Mmk4TVZXd2p1bnMzeHl2cEgwTFJNcUY1ek9KRklfTVFmbGJh?oc=5",
-   "source": "www.tmgm.com",
-   "published": "2026-12-23T23:07+00:00",
-   "added": "2026-12-25T02:22+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities"
-   ],
-   "priority": "low",
-   "score": 4,
-   "regions": [
-    "Oceania"
-   ],
-   "tags": [
-    "iron ore"
-   ],
-   "summary": "Australian Dollar extends winning streak to five with no support from iron ore www.tmgm.com",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "44ec5bac8496",
-   "title": "Without support from iron ore, the Australian Dollar posts a fifth consecutive gain",
-   "original_title": "Without support from iron ore, the Australian Dollar posts a fifth consecutive gain",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTVdPZnFtSkxqTkduNzdhT1NiVmxPLW9hX2puMTRNSmJjeGg5U01rNTEzMDA5SXVuZG45YVZ1eHdKdVNCa1NDSC16am5RZXNFNU1MZnlmMnhCQWVsaXd6dmFZSGtOYVFQLTZEeWVpZEx5cW9VdE4wWDBhd1FGWG95V3ZGTTlEOFJiVWtfS0hOZFY1MVpxQWhwRGVsTldzYXJaaDFYVXgwNlhPZy1WT0R6bVFURkU5MDVwZkFQd0IwMHB3eWFJZDlwVkx1YWY1Vm1hWVlWS3hJX1R6blh2?oc=5",
-   "source": "www.tmgm.com",
-   "published": "2026-12-23T23:06+00:00",
-   "added": "2026-12-25T02:22+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities"
-   ],
-   "priority": "low",
-   "score": 4,
-   "regions": [
-    "Oceania"
-   ],
-   "tags": [
-    "iron ore"
-   ],
-   "summary": "Without support from iron ore, the Australian Dollar posts a fifth consecutive gain www.tmgm.com",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "e5c4665534e5",
-   "title": "The Australian Dollar makes it five in a row without any help from iron ore",
-   "original_title": "The Australian Dollar makes it five in a row without any help from iron ore",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWp4cWloNi1VUWJMbVdPR2dEY2ZXVlJQa2tkOXpUT0dhU2hlam13Zk9XNXZMU09RazhMcXZTbWNWdDgyQTVKM1dVS3N6ck1FbWpfeDd6OTgtTTJ2U284Y0dmVzV5Wjg0dmRFZkY5cjZJalpGVGpmcUhiWWxrbmhvNTA2MVhxekxVcHJ3UUx5VGEyaU9PMTA5MFQxWllrOE9KT0FkN1BTZl9FRHhhMGlOdDNhZnpMQlVvUHc?oc=5",
-   "source": "FXStreet",
-   "published": "2026-12-23T23:00+00:00",
-   "added": "2026-12-27T02:11+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities"
-   ],
-   "priority": "low",
-   "score": 4,
-   "regions": [
-    "Oceania"
-   ],
-   "tags": [
-    "iron ore"
-   ],
-   "summary": "The Australian Dollar makes it five in a row without any help from iron ore FXStreet",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "15577c1d3962",
-   "title": "Iran Strikes Kuwait Again, Houthis Hit Saudi Ports as Gulf Airspaces Remain Open - Avi-Go",
-   "original_title": "Iran Strikes Kuwait Again, Houthis Hit Saudi Ports as Gulf Airspaces Remain Open - Avi-Go",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wMktneDFxeWZlLTNEMWtHS2N5bWhGYmd0ZTJQX0cwWU9xelowbTFCYU9OaHFONEcxQ1k1NGhWWXNPR0FfMHNVcjFERlI4LW1oWmw3Sk5YU3hBTFJSQWJ2VXBUYm9oZFVMSVBjUUFYS0ZiMUU?oc=5",
-   "source": "Avi-Go",
-   "published": "2026-12-23T22:41+00:00",
-   "added": "2026-12-24T09:52+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports",
-    "geopolitics"
-   ],
-   "priority": "low",
-   "score": 7,
-   "regions": [
-    "Middle East"
-   ],
-   "tags": [
-    "houthi",
-    "port",
-    "ports"
-   ],
-   "summary": "Iran Strikes Kuwait Again, Houthis Hit Saudi Ports as Gulf Airspaces Remain Open Avi-Go",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "af57a7c1accf",
-   "title": "EU reshuffles steel quotas as Japan and Viet Nam gain",
-   "original_title": "EU reshuffles steel quotas as Japan and Viet Nam gain",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpeEpESlBEekR6WXVlcHU4QTY1WnhkakhjZHptV2tsQzl3NnFOa3o1VFdzUlpUZXR6Tjg0MURFYmRsaUNNRGNyMHhrSmJQMGd2emRZb0Z4c05Semc?oc=5",
-   "source": "Aju Press",
-   "published": "2026-12-23T22:39+00:00",
-   "added": "2026-12-24T02:52+00:00",
-   "lang": "en",
-   "category": "regulation",
-   "categories": [
-    "regulation",
-    "commodities"
-   ],
-   "priority": "medium",
-   "score": 7,
-   "regions": [
-    "EU institutions",
-    "Asia"
-   ],
-   "tags": [
-    "eu ",
-    "quota",
-    "steel"
-   ],
-   "summary": "EU reshuffles steel quotas as Japan and Viet Nam gain Aju Press",
-   "why": "Rule change that may alter compliance costs or market access for Polish port and logistics operators.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "8cd0d896f947",
-   "title": "Putin, Erdogan To Discuss Stalled Ukraine Grain Deal Amid Rising Food Prices",
-   "original_title": "Putin, Erdogan To Discuss Stalled Ukraine Grain Deal Amid Rising Food Prices",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGJFOUpxYXBWT3VPMWFxcGF1SmFOclQtTVp5X1NsUHlpRUpQLTZMdWFSVUVyV3ZrZUtoWXZ2al9HWk1WMEVFeUNxV2k3OU9GX3d3TTl6X3JzZ3BJY016ZmM4RDNaZHJjZEJ2czFzS1FQcnZIRk45VEpqZjYzdWhMN25qd3NwSkVpeTN2b2RHUFJnWUwxTUZFMkFfdjJSanhaTkdKYzI1aUc5M3ZvQkc4cmRuNA?oc=5",
-   "source": "The Media Line",
-   "published": "2026-12-23T22:39+00:00",
-   "added": "2026-12-25T21:39+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities",
-    "geopolitics"
-   ],
-   "priority": "low",
-   "score": 7,
-   "regions": [
-    "Ukraine & Black Sea"
-   ],
-   "tags": [
-    "grain",
-    "prices",
-    "ukraine"
-   ],
-   "summary": "Putin, Erdogan To Discuss Stalled Ukraine Grain Deal Amid Rising Food Prices The Media Line",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "95248f2be0c8",
-   "title": "China’s November coke output falls 2.7% m/m to 38.18 million tonnes",
-   "original_title": "China’s November coke output falls 2.7% m/m to 38.18 million tonnes",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWmc0UVJuX25EUTh1R3JmQzl6REZndmJqUjRxSjRPRTNDc3FGVVliR2ZwLVNXeTBzYkdnSGo1aUo0Skl6ZEpXRHJqcWxpOWhvc1luck85ZnpWcnA2YXItTnRXbmRFZVJzaDZPRlZ6eG5wOW4wbmlKUWg5S01URThwTXVRY3B3bmVQWTExdm9rNGZlblN5RVBr?oc=5",
-   "source": "The Coal Trader",
-   "published": "2026-12-23T22:13+00:00",
-   "added": "2026-12-23T22:24+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities",
-    "geopolitics"
-   ],
-   "priority": "low",
-   "score": 5,
-   "regions": [
-    "Asia"
-   ],
-   "tags": [
-    "china",
-    "coal"
-   ],
-   "summary": "China’s November coke output falls 2.7% m/m to 38.18 million tonnes The Coal Trader",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "8f9ceca7b251",
-   "title": "Smart Ship Hub on its way to touch 900 contracted vessels as demand grows for integrated maritime intelligence",
-   "original_title": "Smart Ship Hub on its way to touch 900 contracted vessels as demand grows for integrated maritime intelligence",
-   "url": "https://www.hellenicshippingnews.com/smart-ship-hub-on-its-way-to-touch-900-contracted-vessels-as-demand-grows-for-integrated-maritime-intelligence/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-23T22:00+00:00",
-   "added": "2026-12-23T22:24+00:00",
-   "lang": "en",
-   "category": "shipping",
-   "categories": [
-    "shipping",
-    "ports"
-   ],
-   "priority": "medium",
-   "score": 10,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "charter",
-    "port",
-    "ports",
-    "shipowner",
-    "vessel"
-   ],
-   "summary": "Leading maritime intelligence platform Smart Ship Hub (SSH) technology is now on its way to being deployed to 900 vessels across shipowners, operators , charterers, marine insurers and ports, addressing the growing need for integrated digital platforms capable of delivering real-time operational intelligence without significant financial investment. The milestone reflects growing demand for a unified approach to maritime digitalisation, replacing multiple standalone applications with a single platform covering vessel performance, machinery condition monitoring, voyage optimisation, emissions compliance and operational reporting. Moving from data to actionable insights and information to intelligence for the ecosystem. Acting as a disruptor to maritime technology, SSH’s onboard gateway technology has reduced the cost of investing in its technology to under US$600, removing a major financial barrier to digitalisation. Joy Basu, CEO of Smart Ship Hub, said: “The global maritime industry continues to increase its investment footprint across digital technologies, but too much operational information remains fragmented across systems that do not communicate effectively. “Our approach is to make digitalisation affordable for every vessel, regardless of its age or equipment and enable high quality data set for onboard and shore intelligence .",
-   "why": "Freight market or carrier development affecting vessel calls and rates.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "70d750ab63ac",
-   "title": "KR & Hyundai Motor and Kia’s Robotics LAB Extend MobED Robot Trials to Car Carrier",
-   "original_title": "KR & Hyundai Motor and Kia’s Robotics LAB Extend MobED Robot Trials to Car Carrier",
-   "url": "https://www.hellenicshippingnews.com/kr-hyundai-motor-and-kias-robotics-lab-extend-mobed-robot-trials-to-car-carrier/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-23T22:00+00:00",
-   "added": "2026-12-23T22:24+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports",
-    "shipping",
-    "equipment"
-   ],
-   "priority": "medium",
-   "score": 9,
-   "regions": [
-    "Asia"
-   ],
-   "tags": [
-    "carrier",
-    "port",
-    "robotic",
-    "terminal",
-    "vessel"
-   ],
-   "summary": "Korean Register (KR), together with Hyundai Motor and Kia’s Robotics LAB, Hyundai Glovis and G-Marine Service, has carried out a port-to-vessel navigation demonstration of MobED (Mobile Eccentric Droid), the Robotics LAB’s mobile robot platform. The trial took place at a terminal in Pyeongtaek Port, Gyeonggi Province, South Korea, and aboard the pure car and truck carrier (PCTC) GLOVIS CONDOR. This builds on the world’s first onboard demonstration of MobED, Hyundai Motor and Kia’s autonomous mobile robot platform, carried out aboard the multipurpose vessel HYUNDAI DUBAI in July 2026. Engineers and staff from the participating organizations watch MobED navigate a car deck aboard the pure car and truck carrier GLOVIS CONDOR MobED is a mobile robot platform whose Drive-and-Lift (DnL) technology enables each of its four wheels to adjust height independently. Earlier in 2026, MobED received the Best of Innovation Award in the Robotics category at CES (Consumer Electronics Show), the world’s largest consumer electronics and IT exhibition. Engineers and staff from KR, Hyundai Motor and Kia’s Robotics LAB, Hyundai Glovis and G-Marine Service pose for a group photo with MobED in front of the pure car and truck carrier GLOVIS CONDOR, berthed at Pyeongtaek Port.",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "59a1b5453aae",
-   "title": "ENGINE: Global Bunker Fuel Availability Outlook",
-   "original_title": "ENGINE: Global Bunker Fuel Availability Outlook",
-   "url": "https://www.hellenicshippingnews.com/engine-global-bunker-fuel-availability-outlook-7/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-23T22:00+00:00",
-   "added": "2026-12-23T22:24+00:00",
-   "lang": "en",
-   "category": "geopolitics",
-   "categories": [
-    "rail",
-    "geopolitics",
-    "ports",
-    "commodities",
-    "supplychain"
-   ],
-   "priority": "medium",
-   "score": 8,
-   "regions": [
-    "Middle East",
-    "Asia"
-   ],
-   "tags": [
-    "barge",
-    "bunker",
-    "lead time",
-    "suez",
-    "terminal"
-   ],
-   "summary": "East of Suez VLSFO and HSFO supply remains constrained in Singapore as buyers have booked most terminal loading slots and barge capacity ahead of the Christmas holidays, a source said. VLSFO needs lead times of 13-18 days and HSFO 12-15 days. LSMGO lead times have lengthened to around 10 days. Availability is tight in Las Palmas, where buyers are advised to book 7-10 days ahead, a trader said. VLSFO availability is tight at Nigeria’s Lagos Anchorage, with lead times of around 12 days. LSMGO demand has reportedly declined in New York despite LSMGO and VLSFO availability being fine, with most suppliers able to deliver within 4-6 days, compared with 2-4 days last week. VLSFO and LSMGO availability is normal, with lead times of 5-8 days, against 5-7 days last week, a source said. Both grades need lead times of 6-8 days, up from 5-7 days last week. High wind gusts could disrupt operations there on 24-25 December.",
-   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "60268806793e",
-   "title": "Can biofuels now save shipowners money?",
-   "original_title": "Can biofuels now save shipowners money?",
-   "url": "https://www.hellenicshippingnews.com/can-biofuels-now-save-shipowners-money/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-23T22:00+00:00",
-   "added": "2026-12-23T22:24+00:00",
-   "lang": "en",
-   "category": "regulation",
-   "categories": [
-    "regulation",
-    "shipping",
-    "equipment"
-   ],
-   "priority": "low",
-   "score": 7,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "alternative fuel",
-    "regulation",
-    "shipowner"
-   ],
-   "summary": "For shipowners and operators, the transition towards lower-carbon fuels has traditionally involved balancing environmental commitments, regulatory obligations and operational costs. Until recently, the higher price of biofuels often made conventional marine fuels the more economical choice, even when accounting for the financial implications of emissions regulations. With the EU Emissions Trading System (EU ETS) and FuelEU Maritime introducing additional financial considerations, fuel selection is becoming an increasingly important part of commercial voyage planning. A changing cost equation The price difference between conventional marine fuels and biofuels has narrowed, creating new opportunities for shipowners and operators to manage their overall voyage costs. Biofuels in practice: Understanding the potential savings To illustrate how this changing cost equation can translate into commercial benefits, consider a hypothetical voyage between Algeciras, Spain, and Piraeus, Greece. The example demonstrates how incorporating biofuels can help offset regulatory costs, even when the initial fuel expenditure is slightly higher. Although these figures are illustrative and will vary depending on fuel prices, vessel characteristics, consumption and regulatory exposure, they highlight an important development: biofuels can offer commercial advantages alongside their potential to reduce lifecycle greenhouse gas emissions. Understanding the relationship between fuel selection, emissions and regulatory costs can help shipowners make more informed procurement decisions and identify potential efficiencies.",
-   "why": "Rule change that may alter compliance costs or market access for Polish port and logistics operators.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "6250f0455dff",
-   "title": "Gibraltar sees busiest November for bunker calls since 2017",
-   "original_title": "Gibraltar sees busiest November for bunker calls since 2017",
-   "url": "https://www.hellenicshippingnews.com/gibraltar-sees-busiest-november-for-bunker-calls-since-2017/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-23T22:00+00:00",
-   "added": "2026-12-23T22:24+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports",
-    "commodities"
-   ],
-   "priority": "low",
-   "score": 7,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "bunker",
-    "port",
-    "port authority"
-   ],
-   "summary": "Gibraltar recorded 502 bunker calls in November, up 4% from 485 a year earlier and the most for the month in nine years, according to data from the Gibraltar Port Authority. This was the port’s busiest November since 2017, when it recorded 541 bunker calls. Calls rose by 11% from 451 in October, recovering from a 5% dip. The port recorded 5,239 bunker calls in the 11 months of 2026, a 9% increase from the same period last year. This is the highest January-November total since 2021. Monthly bunker calls in 2026 have exceeded the five-year average for 2021-2025 in every month except January. November calls were well above the five-year average of 454. Gibraltar received 34 cruise ship calls in November, down by one from October but up from 30 a year earlier. The port received 235 cruise ship calls in the first 11 months of 2026, up from 208 in the same period last year.",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "c12de245c48d",
-   "title": "Chinese companies expand Brazilian mining investments beyond iron ore",
-   "original_title": "Chinese companies expand Brazilian mining investments beyond iron ore",
-   "url": "https://www.hellenicshippingnews.com/chinese-companies-expand-brazilian-mining-investments-beyond-iron-ore/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-23T22:00+00:00",
-   "added": "2026-12-23T22:24+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities",
-    "geopolitics"
-   ],
-   "priority": "low",
-   "score": 7,
-   "regions": [
-    "Asia",
-    "Latin America"
-   ],
-   "tags": [
-    "china",
-    "chinese",
-    "copper",
-    "iron ore"
-   ],
-   "summary": "Chinese companies are buying up mines in Brazil, one of the world’s leading mineral producers. Mineral cooperation between China and Brazil, once focused on iron ore, appears to be expanding to copper, nickel and lithium, key raw materials for advanced industries such as electric vehicles and batteries. With Brazil’s government also working to develop its domestic mineral refining and processing industries, attention is turning to whether mineral cooperation between the two countries will expand. Chinese investment in Brazilian mining rose to $1.76 billion (about 2.3575 trillion won) last year, more than triple the previous year’s level, Chinese business news outlet Jiemian and others reported on the 23rd. Mining also accounted for 29% of total Chinese investment in Brazil, the highest share since records began. Chinese mining company CMOC, for example, acquired four more gold mines in Brazil in January this year, 10 years after buying niobium and phosphate mines in the country in 2016. In the past, mineral cooperation between China and Brazil was focused mainly on iron ore, but Chinese investment in Brazil is expanding into other areas as the global energy transition accelerates and competition to secure critical minerals intensifies.” Investment is diversifying beyond iron ore to copper, nickel, lithium, niobium, tin and tantalum.",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "516ab03ff246",
-   "title": "87 Days From Colombia to Gladstone: How 413 Kilograms of Cocaine Reached Australia",
-   "original_title": "87 Days From Colombia to Gladstone: How 413 Kilograms of Cocaine Reached Australia",
-   "url": "https://www.hellenicshippingnews.com/87-days-from-colombia-to-gladstone-how-413-kilograms-of-cocaine-reached-australia/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-23T22:00+00:00",
-   "added": "2026-12-23T22:24+00:00",
-   "lang": "en",
-   "category": "shipping",
-   "categories": [
-    "shipping"
-   ],
-   "priority": "low",
-   "score": 6,
-   "regions": [
-    "Latin America",
-    "Oceania"
-   ],
-   "tags": [
-    "bulk carrier",
-    "carrier",
-    "vessel"
-   ],
-   "summary": "Australian authorities boarded a bulk carrier anchored 23 nautical miles off Gladstone, Queensland, and recovered 413 kilograms of cocaine in 14 bales hidden inside the ship’s wall cavities. Police allege that “daughter vessels,” small boats sent from shore to collect the consignment at sea, were to pull the cocaine off the carrier before it berthed. Reconstructing the ship’s voyage back from the Queensland anchorage, Windward MIOC traced it through 87 days and more than 13,000 nautical miles, with its last Colombian port call falling on September 4 to 7, 2026, at Puerto Drummond, a coal export terminal on the Caribbean coast. The bulk carrier’s 87-day voyage from a Colombian port call at Puerto Drummond to the Gladstone anchorage, where Australian authorities boarded and recovered 413 kilograms of cocaine. Inside its wall cavities, officers found 14 bales containing 413 kilograms of cocaine with an estimated Australian street value in the hundreds of millions of dollars. The Voyage Reconstructing the vessel’s track across the preceding 87 days, Windward MIOC identified a single Colombian port call followed by a long, geographically scattered run that reached Australia from Asia rather than directly from South America. A vessel with crew complicity and internal concealment can sail clean for 87 days while carrying hundreds of kilograms of narcotics.",
-   "why": "Freight market or carrier development affecting vessel calls and rates.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "42cd911b0f7e",
-   "title": "Port of Rotterdam Authority will cease making webcam footage publicly available on 31 December 2026",
-   "original_title": "Port of Rotterdam Authority will cease making webcam footage publicly available on 31 December 2026",
-   "url": "https://www.hellenicshippingnews.com/port-of-rotterdam-authority-will-cease-making-webcam-footage-publicly-available-on-31-december-2026/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-23T22:00+00:00",
-   "added": "2026-12-24T02:52+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports"
-   ],
-   "priority": "low",
-   "score": 5,
-   "regions": [
-    "Western Europe"
-   ],
-   "tags": [
-    "port",
-    "port authority"
-   ],
-   "summary": "The Port of Rotterdam Authority will cease publicly broadcasting live footage from the webcams in the Port of Rotterdam on 31 December 2026. This concerns the cameras in the Amazonehaven and the Nieuwe Waterweg. The Port Authority will also stop providing links to other public webcams in the port. The operational camera systems used to enhance security in the Port of Rotterdam will remain in use. This advice recommends that live camera footage should not be shared via the internet unless it is necessary for operational purposes. Publicly available footage could provide foreign intelligence services with insights into ship movements, the transport of military equipment, activities at strategic port locations and patterns in the flow of goods. The Rotterdam Harbour Master’s Division (DHMR) uses two operational camera systems for vessel guidance, surveillance, security, incident response and traffic management. These systems are separate from the public webcams and will remain available for these tasks. Source: Port of Rotterdam",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "extract"
-  },
-  {
-   "id": "702ad41909bc",
-   "title": "A Message from the Baltic Exchange Chairman",
-   "original_title": "A Message from the Baltic Exchange Chairman",
-   "url": "https://www.hellenicshippingnews.com/a-message-from-the-baltic-exchange-chairman/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-23T22:00+00:00",
-   "added": "2026-12-25T21:39+00:00",
-   "lang": "en",
-   "category": "supplychain",
-   "categories": [
-    "supplychain"
-   ],
-   "priority": "low",
-   "score": 4,
-   "regions": [
-    "Baltic & Nordics"
-   ],
-   "tags": [
-    "baltic",
-    "disruption"
-   ],
-   "summary": "As 2026 draws to its close, I have been reflecting on what has been an extraordinary year, both for our industry and for Baltic Exchange. The freight markets in 2026 have witnessed some quite remarkable volatility, with geopolitical events bringing considerable uncertainty and disruption to established trading patterns. Throughout such periods, we are particularly mindful of the responsibilities that accompany the Baltic’s role within the maritime industry. Closer to home there has been a wonderful response to our fundraising appeal for the RNLI and the new Salcombe lifeboat, Baltic Exchange IV. Thanks to the remarkable generosity of our members and the wider maritime community, the Baltic Exchange Charitable Foundation, supported by the Baltic, has raised some £725,000 towards our target of £1.25 million. Our longstanding association with the RNLI is one of which the Baltic can be immensely proud, and I look forward to seeing the new lifeboat enter service in September 2027. As we look ahead to 2027, it will be an important one for the Baltic as we progress our planned leadership transition, with Mark Jackson taking on a broader strategic remit and Sigrid Teig who recently joined us as Deputy CEO transitioning to the role of CEO.",
-   "why": "Shift in trade routes, sourcing or logistics demand that can change cargo volumes through Polish ports and corridors.",
-   "summary_method": "extract"
   }
  ]
 }
