@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:44+00:00",
+ "generated_at": "2027-01-02T09:40+00:00",
  "categories": {
   "ports": "Ports & Terminals",
   "shipping": "Shipping & Freight",
@@ -13,6 +13,33 @@
   "company": "Company Watch"
  },
  "items": [
+  {
+   "id": "b774218ecb1f",
+   "title": "Event in Poland to focus on logistic potential of Middle Corridor and Azerbaijan's role",
+   "original_title": "Event in Poland to focus on logistic potential of Middle Corridor and Azerbaijan's role",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEVqbmRQMVNfaVJLS3dGenRiblg0dU9oM1AzMDM5UV9yX0x0SUd1R2NVQTU5aHU4ZEdDTEFIMHdZWm5GaXdjbkxCYzVyZG1LVXRKWEpyQ3UxOU9rd2s2NG93N3MtcWd6cFNHb3ZrSzdTdW5ZR2FzVkhpTXVnSVc5am1DemtZeHZtVmdzQVVOMzRQc0liV3RWd3dCbkpfMEtvN1VyQ3hwSUI4UXRGZHpBb3lWckE3RmFFV05PTkhRLXY?oc=5",
+   "source": "Report.az",
+   "published": "2027-01-02T09:22+00:00",
+   "added": "2027-01-02T09:40+00:00",
+   "lang": "en",
+   "category": "supplychain",
+   "categories": [
+    "supplychain"
+   ],
+   "priority": "low",
+   "score": 5,
+   "regions": [
+    "Poland",
+    "Asia"
+   ],
+   "tags": [
+    "middle corridor",
+    "poland"
+   ],
+   "summary": "Event in Poland to focus on logistic potential of Middle Corridor and Azerbaijan's role Report.az",
+   "why": "Shift in trade routes, sourcing or logistics demand that can change cargo volumes through Polish ports and corridors.",
+   "summary_method": "feed"
+  },
   {
    "id": "5873e1459806",
    "title": "Australia Resource Exports 2027 Forecast at A$430B as LNG Rises",
@@ -36,6 +63,36 @@
    ],
    "summary": "Australia Resource Exports 2027 Forecast at A$430B as LNG Rises JournalArta",
    "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "633bec47795c",
+   "title": "U.S military suspends Hormuz shipping support as Iran threatens Gulf oil terminals",
+   "original_title": "U.S military suspends Hormuz shipping support as Iran threatens Gulf oil terminals",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWHhiR0ZjNEtGSWxKclAzS1FyODR1VTFiQ3pCd1JFekRzeHpBSlgwcmFxekloZ3dweG45ZkRxUEFvNjJBbGE5Y1NUTDFoNzhJY3JiVkN0NUIyZUlLUjJfVmZacWN6cjlsRHdQT2Z6TVpQSVlXSWRoSFVxNjBhV0t6VWxXZ2lMNWN6bjJYMkY3ajloR0ItZW1TS3ByWGY4NFBvZTJ5LTdZeXBzRXl4clpmcUdSakswTi1kTzdqY1I2MndWNjQzVFE?oc=5",
+   "source": "Investing.com",
+   "published": "2027-01-02T00:09+00:00",
+   "added": "2027-01-02T09:40+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "ports",
+    "shipping"
+   ],
+   "priority": "medium",
+   "score": 10,
+   "regions": [
+    "Middle East"
+   ],
+   "tags": [
+    "hormuz",
+    "military",
+    "shipping",
+    "terminal"
+   ],
+   "summary": "U.S military suspends Hormuz shipping support as Iran threatens Gulf oil terminals Investing.com",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
    "summary_method": "feed"
   },
   {
@@ -447,6 +504,34 @@
    ],
    "summary": "GENMA ships cranes and ship loaders to Karachi terminal Port Technology",
    "why": "New handling, rail or terminal technology relevant to capex planning and terminal productivity.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "65b5407debc6",
+   "title": "Saudi-Led Coalition Clears 26 Suspected Houthi Naval Mines From Red Sea Shipping Routes",
+   "original_title": "Saudi-Led Coalition Clears 26 Suspected Houthi Naval Mines From Red Sea Shipping Routes",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2J3NzRuRmdFaUpXUFp1RzJzbmFqcXEtbkNPMy1Jd2tsSXc3UTRGcGlmdDJiMlZ3RkFHX2xrUkdockdLMU5QUmlYZGhuSzI0TWdURk91MFVBMDNzenk1RWpSeUYxdWc0TGtjQmZKQ09adW1PQkpmWElyWks4Q0kxWjFlR21IVnZvOFU1bURjT2ZUT3lGbnhzNHVJMFkwX2E5aGJFbFhHMEFpaUhCd19CaXEtZGpLV2NSRVlRODZwMWc?oc=5",
+   "source": "The Media Line",
+   "published": "2027-01-01T09:21+00:00",
+   "added": "2027-01-02T09:40+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "shipping"
+   ],
+   "priority": "medium",
+   "score": 9,
+   "regions": [
+    "Middle East"
+   ],
+   "tags": [
+    "houthi",
+    "red sea",
+    "shipping"
+   ],
+   "summary": "Saudi-Led Coalition Clears 26 Suspected Houthi Naval Mines From Red Sea Shipping Routes The Media Line",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
    "summary_method": "feed"
   },
   {
@@ -4051,6 +4136,31 @@
    "summary_method": "feed"
   },
   {
+   "id": "592e874cfb64",
+   "title": "Gulf bourses gain as investors shrug off shipping risks, geopolitics",
+   "original_title": "Gulf bourses gain as investors shrug off shipping risks, geopolitics",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd2tsSUotUkxwQTVaY3UzMUVEYmxiN0JFZzQzajR3RVJoVmZfU1V4LVI4WHBocGdGVHFMU3h0VW84bmhZVk5lX0UxWEdQanpzRzRTMEhiWDJ5Zk5ocmYxa0FndjY0S1gtZjlpZHNndnRrQXhteUtjQnFCYjFNQjBTd2YyRll5VFFwR09tVVpGSGExYllGbldOTmMxZmtPVFlObGtfOTZ0RkNZcUlQaGNLWFMxdw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T13:25+00:00",
+   "added": "2027-01-02T09:40+00:00",
+   "lang": "en",
+   "category": "shipping",
+   "categories": [
+    "shipping"
+   ],
+   "priority": "low",
+   "score": 3.0,
+   "regions": [
+    "Global"
+   ],
+   "tags": [
+    "shipping"
+   ],
+   "summary": "Gulf bourses gain as investors shrug off shipping risks, geopolitics Reuters",
+   "why": "Freight market or carrier development affecting vessel calls and rates.",
+   "summary_method": "feed"
+  },
+  {
    "id": "c5bfb0ce8c3d",
    "title": "KTZ, Global DTC launch terminal system trial at Kazakhstan's Kuryk Port",
    "original_title": "KTZ, Global DTC launch terminal system trial at Kazakhstan's Kuryk Port",
@@ -6750,6 +6860,34 @@
    "summary": "Dec 29 (Reuters) – Seatrium said on Tuesday it had secured a contract worth more than S$3 billion ($2.31 billion) from LNG Alliance for engineering, procurement, construction, installation and commissioning (EPCIC) work on the Amigo LNG project in Mexico. Seatrium will carry out the EPCIC work for two newbuild process barges, which will form the core LNG production facility of the project in the Mexican state of Sonora. The offshore engineering firm expects work to start in the first quarter of 2027 and targets delivery in the fourth quarter of 2029. The order marks Seatrium’s first large-capacity newbuild project and its first-ever contract with Singapore-based LNG Alliance, which develops LNG infrastructure. The Amigo LNG project will process natural gas from the US Permian Basin for export to Asia and Latin America, Seatrium said. It expects the project to improve LNG supply connectivity between North America and international energy markets. Two LNG tankers have changed course away from the Florida Straits and towards the Yucatan Channel, ship tracking data showed on Tuesday, in a possible sign of rising concerns about maritime security in the region after US forces struck military facilities in Cuba early on Monday.",
    "why": "Hinterland rail, inland waterway or intermodal development affecting port connectivity.",
    "summary_method": "extract"
+  },
+  {
+   "id": "f5d9afb258df",
+   "title": "Putin ally proposes chilling deal to Trump: ‘You take Cuba, we grab NATO’s Baltic States'",
+   "original_title": "Putin ally proposes chilling deal to Trump: ‘You take Cuba, we grab NATO’s Baltic States'",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOUJKN3RFRWRXUkNVbWdxYUF5dnhvdzc0TzFuRVpBZm1hTkxwbTRLTzVQYV9OR3ZqWnQxQ2c1bWVxMHdMallkaWFxV094VDhNcF9hSjFDWm50bENmQmVSclJoTC1xaUNGd2xuVGpDVDJTSEcyU2d3RXZ5MEhmazdTZFBOY3pZa3Z5T3BRZXdQOTdQMzIt0gGaAUFVX3lxTFBUTGR5aVpkb2k1U0YtVEpaNXhBOEJEMlZNakRvd0Fkc1c2dURTNy1jVS13LURVUE1hSzZGbXpJTkM5aHFKd0U2dnZ5cEJvSnQzNTJrX1BqMDQyQ2xBUnA0TjRxUGdQbi1VbVppclB4eDdNZllaUjByTklVNDBiV3psbC04MlVXWjBERjg5NE1DM3RhbUxncmgyRFE?oc=5",
+   "source": "Daily Express US",
+   "published": "2026-12-29T20:24+00:00",
+   "added": "2027-01-02T09:40+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "equipment"
+   ],
+   "priority": "low",
+   "score": 7,
+   "regions": [
+    "Baltic & Nordics"
+   ],
+   "tags": [
+    "baltic",
+    "grab",
+    "nato"
+   ],
+   "summary": "Putin ally proposes chilling deal to Trump: ‘You take Cuba, we grab NATO’s Baltic States' Daily Express US",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
+   "summary_method": "feed"
   },
   {
    "id": "557631f805d6",
@@ -10630,6 +10768,36 @@
    ],
    "summary": "East Port Said receives record 2,819-vehicle shipment at Suez Canal automotive terminal - Urban & Transport - Egypt Ahram Online",
    "why": "Competitor or partner port development on the Baltic.",
+   "summary_method": "feed"
+  },
+  {
+   "id": "c50f12f4999a",
+   "title": "2 Russia-Linked Shadow Fleet Tankers Spotted Circling Over Undersea Cable Linking UK And Faroe Islands",
+   "original_title": "2 Russia-Linked Shadow Fleet Tankers Spotted Circling Over Undersea Cable Linking UK And Faroe Islands",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mRncySWhrMnU2Vk13T1prWVc5ejdyNk44TzhqN2l4R0hXRXJnM2dheFI3OUtHSWE1NTlhVVpaWm91SExTaXZTcnpBU1R0c2ZnTW5GNGxkbEFBaFRJZ1l4blpqZGVYcDl1RlJrZkxRNlVMaTRkMmpIODRiSQ?oc=5",
+   "source": "Marine Insight",
+   "published": "2026-12-28T12:29+00:00",
+   "added": "2027-01-02T09:40+00:00",
+   "lang": "en",
+   "category": "geopolitics",
+   "categories": [
+    "geopolitics",
+    "shipping"
+   ],
+   "priority": "medium",
+   "score": 10,
+   "regions": [
+    "Western Europe",
+    "Russia & Belarus"
+   ],
+   "tags": [
+    "fleet",
+    "russia",
+    "shadow fleet",
+    "undersea cable"
+   ],
+   "summary": "2 Russia-Linked Shadow Fleet Tankers Spotted Circling Over Undersea Cable Linking UK And Faroe Islands Marine Insight",
+   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
    "summary_method": "feed"
   },
   {
@@ -16505,166 +16673,6 @@
    ],
    "summary": "US stock futures edge higher on Christmas Eve after US–China trade truce extension The News International",
    "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "6859612f8136",
-   "title": "How Long It Takes A Shipping Container From China To Reach New York",
-   "original_title": "How Long It Takes A Shipping Container From China To Reach New York",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN2gtMlBvODN2SUV4a1I4aXFNOGtOLXU1S2NrV3ZiTF93Vlh3d2c1NmtBNWdObjRyYUpTMDF6cGwyaHBNZ1k1MmFTdmdOQzB0VjZRcS05R19vOWR6SUw5M2ZIWk1mbjJuVXVOWTg4dm9BUjZvWjFXZy0taTBjUzlxblY3bHFhMlhzazE5R0xsUk9PVnRBMmJ6ZzdkZWlVRlRhQXRtTWZ1TUZURHZGSjF4ZHU4MDRpdw?oc=5",
-   "source": "WorldAtlas",
-   "published": "2026-12-24T17:45+00:00",
-   "added": "2026-12-25T02:22+00:00",
-   "lang": "en",
-   "category": "geopolitics",
-   "categories": [
-    "shipping",
-    "geopolitics"
-   ],
-   "priority": "low",
-   "score": 4,
-   "regions": [
-    "Asia",
-    "North America"
-   ],
-   "tags": [
-    "china",
-    "shipping"
-   ],
-   "summary": "How Long It Takes A Shipping Container From China To Reach New York WorldAtlas",
-   "why": "Security or sanctions development that can reroute Baltic and Central European cargo flows.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "9865a78f4577",
-   "title": "Libya army forces launch blitz to retake lost oil ports",
-   "original_title": "Libya army forces launch blitz to retake lost oil ports",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdjdOdnh2b0ZwSDFQclljQ1YtUEk1TWl4YTIyLWZLb1ZsQ01EdEtGN0VTaXJ4TGVoSGppTGM0SjUtZnRYVFNFX1Jod2pDdm94Um5UcWlxTEVfd2RaT1NyRVdURndOLXlxd29ZeDRvbzRHNEYzVHQ4REo2OHFnY1pqM2hMeEZXQ1ZoMmZjNmxmbXBrWFRfUkFKWTVn?oc=5",
-   "source": "Yeni Safak English",
-   "published": "2026-12-24T17:24+00:00",
-   "added": "2026-12-26T19:13+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports"
-   ],
-   "priority": "low",
-   "score": 4,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "port",
-    "ports"
-   ],
-   "summary": "Libya army forces launch blitz to retake lost oil ports Yeni Safak English",
-   "why": "Competitor or partner port development on the Baltic.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "0ba84a3b451d",
-   "title": "Baltic Index Logs Second Consecutive Annual Gain",
-   "original_title": "Baltic Index Logs Second Consecutive Annual Gain",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaGxGV2ItQXVscmZKNU1xcWMzWnh3Rm5xRGVGSmJ1Wjc0NjFXZlRfcEVNT3ctNmtwRzMxNEdvZ0JVVmhuV3AxZWlJU0xfYTZYaUY5djBGSVVBY0ZwcDc1N1kwMG44T1Q0OWU2OEtEWXVJU3VkUkVuVjJ0UzNleFVPN0hyaVZSVk5kdFlmZVV30gGTAUFVX3lxTE1ud0o0c0xoOTluenliNGxHTFpmZ2RabDZoWGh2czBlYWZtM2RBM0tXd1RIRm5ZaEp3b3kzczEwZ0xZVVpNOFhuVVN3SS1zUnZ5eEZONjRVOTlDTzlUWEpONEVsMGRvbVctR2RJZU1sUFZwajRLeFVYcmFFc2ZxazA1aVJxR0FNZ0lRcjBvbFlWZlBGbw?oc=5",
-   "source": "Maritime Logistics News",
-   "published": "2026-12-24T17:24+00:00",
-   "added": "2026-12-27T20:34+00:00",
-   "lang": "en",
-   "category": "shipping",
-   "categories": [
-    "shipping"
-   ],
-   "priority": "low",
-   "score": 3,
-   "regions": [
-    "Baltic & Nordics"
-   ],
-   "tags": [
-    "baltic",
-    "logistics"
-   ],
-   "summary": "Baltic Index Logs Second Consecutive Annual Gain Maritime Logistics News",
-   "why": "Freight market or carrier development affecting vessel calls and rates.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "e32b357bfa57",
-   "title": "A 433-foot ship turning inside a Danish port with nine wind turbine blades hanging 197 feet over its side swept them into the crane of a ship tied up nearby, damaged all nine and then hit the dock about six minutes later, and no alarm had gone off",
-   "original_title": "A 433-foot ship turning inside a Danish port with nine wind turbine blades hanging 197 feet over its side swept them into the crane of a ship tied up nearby, damaged all nine and then hit the dock about six minutes later, and no alarm had gone off",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNkItRG9oalJEZUx2aWlDc2ozSC00Y0FrNkM1QWJYc18yVDJwN3hIdDNBRWRpRGhMeFVtdl9rOFZMMFg5cHpqR3NRZzlCalNWd3d6NExUcWEybGE5NlBMNHpLNG1sZm5BVTFKS3AzVlBvNGFIa3JiMHdjWjBIUDQtQW9LdEs?oc=5",
-   "source": "Autonocion.com",
-   "published": "2026-12-24T17:15+00:00",
-   "added": "2026-12-26T01:49+00:00",
-   "lang": "en",
-   "category": "equipment",
-   "categories": [
-    "equipment",
-    "ports"
-   ],
-   "priority": "low",
-   "score": 6,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "crane",
-    "port"
-   ],
-   "summary": "A 433-foot ship turning inside a Danish port with nine wind turbine blades hanging 197 feet over its side swept them into the crane of a ship tied up nearby, damaged all nine and then hit the dock about six minutes later, and no alarm had gone off Autonocion.com",
-   "why": "New handling, rail or terminal technology relevant to capex planning and terminal productivity.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "f1eb956438c7",
-   "title": "Soybeans, corn, and wheat closed higher in Chicago ahead of Christmas",
-   "original_title": "Soybeans, corn, and wheat closed higher in Chicago ahead of Christmas",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYnpMZUxPT3VtbzhZSkg4SWJqOHJmRldBMjhJeDJncWRPUEdEc0pNQTZub0FZR3FwUGVocHU5a21aQ3JnTnFjNnlEbjBHVGFqWTVwWDgwY1ExaEo0X2E2dDNsVjhsUC1XZUdjdmMyV1pWTFc2cWtrOFRZa1V0WGxRUUFiRk5yUmJSS2JSampCa3JvYXdTYVdOWW5CUXBjbjE3cERJTEp6dTFfY2p5VllSNG50Um1mYTNubTdxMmJIdmZWcXBq?oc=5",
-   "source": "Data Portuaria",
-   "published": "2026-12-24T16:46+00:00",
-   "added": "2026-12-25T09:20+00:00",
-   "lang": "en",
-   "category": "commodities",
-   "categories": [
-    "commodities"
-   ],
-   "priority": "medium",
-   "score": 8,
-   "regions": [
-    "Global"
-   ],
-   "tags": [
-    "corn",
-    "soybean",
-    "wheat"
-   ],
-   "summary": "Soybeans, corn, and wheat closed higher in Chicago ahead of Christmas Data Portuaria",
-   "why": "Price or volume signal for bulk cargo (agri, coal, steel, fertilisers, biomass) handled in Polish ports.",
-   "summary_method": "feed"
-  },
-  {
-   "id": "62ee86608f50",
-   "title": "Riga International Airport starts €98 million terminal expansion, due for completion by summer 2030 - Avi-Go",
-   "original_title": "Riga International Airport starts €98 million terminal expansion, due for completion by summer 2030 - Avi-Go",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KLUU3TTJFa2RxUXVGUTNzSWdNX1hsbWdvckQ0OHVOZWpxTHNybzkwLXJyUFBmSVBBYWkwSC1xdnBFcThja2lLNGM4SVF1RlBuT0pkVUd6TERBMFNCSDU5TnlkX3FfdHRZQWRVREdCeExYdUU?oc=5",
-   "source": "Avi-Go",
-   "published": "2026-12-24T16:32+00:00",
-   "added": "2026-12-26T01:49+00:00",
-   "lang": "en",
-   "category": "ports",
-   "categories": [
-    "ports"
-   ],
-   "priority": "low",
-   "score": 5,
-   "regions": [
-    "Baltic & Nordics"
-   ],
-   "tags": [
-    "riga",
-    "terminal"
-   ],
-   "summary": "Riga International Airport starts €98 million terminal expansion, due for completion by summer 2030 Avi-Go",
-   "why": "Competitor or partner port development on the Baltic.",
    "summary_method": "feed"
   }
  ]
